@@ -1,0 +1,15 @@
+{
+  "task": "t04",
+  "variant": "rewrite_02",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t04_rewrite_02_b2",
+  "turns": 0,
+  "elapsed_s": 0.461,
+  "statuses": {},
+  "door_distance_m": null,
+  "threshold_m": null,
+  "reference": "prompt rewrite rule mapping",
+  "passed_acceptance": false,
+  "failure_reason": "template_parse_failed"
+}

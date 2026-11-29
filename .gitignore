@@ -1,0 +1,37 @@
+# Python native virtual environment (Windows .venv only)
+.venv/
+
+# Python bytecode & test caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Ephemeral test sandboxes & temporary model copies (test-and-delete policy)
+tests/.sandbox/
+tmp/
+tmp_*/
+*.tmp
+
+# Run outputs & secrets
+outputs/
+.env
+
+# Local MCP / IDE bridge artifacts
+.ai-bridge/
+.vscode/
+.idea/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# Presentation frontend dependencies, local render scratch & reference pptx templates
+presentation/node_modules/
+presentation/dist/
+presentation/tsconfig.tsbuildinfo
+presentation/video_out/
+docs/*.pptx

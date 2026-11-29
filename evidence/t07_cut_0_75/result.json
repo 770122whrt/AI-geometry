@@ -1,0 +1,54 @@
+{
+  "task": "t07",
+  "variant": "cut_0_75",
+  "mode": "scripted",
+  "model": "scripted",
+  "run_id": "t07_cut_0_75",
+  "turns": 4,
+  "elapsed_s": 3.269,
+  "cube_reloaded": {
+    "branch_id": "cube_raised",
+    "part_id": "p11",
+    "export_name": "cube_raised.glb",
+    "delta_h_m": 0.5,
+    "watertight": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "duplicate_faces": 0,
+    "extents_obb_m": [
+      3.0,
+      2.5,
+      2.5
+    ],
+    "height_span_m": 3.0,
+    "bottom_shift_m": 0.0,
+    "volume_m3": 18.75
+  },
+  "sphere_reloaded": {
+    "branch_id": "sphere_cut",
+    "part_id": "p17",
+    "export_name": "sphere_cut.glb",
+    "cut_height_m": 0.75,
+    "watertight": true,
+    "boundary_edges": 0,
+    "non_manifold_edges": 0,
+    "duplicate_faces": 0,
+    "height_span_m": 1.25,
+    "mesh_volume_m3": 2.860707,
+    "ideal_volume_m3": 2.863424,
+    "volume_rel_err_pct": 0.0949,
+    "rel_tol_pct": 0.3,
+    "mesh_cap_area_m2": 2.943102,
+    "orig_mesh_section_area_m2": 2.943102,
+    "ideal_cap_area_m2": 2.94524,
+    "cap_rel_err_pct": 0.0726,
+    "max_upper_vertex_disp_m": 0.0
+  },
+  "provenance": {
+    "checked_refs": 6,
+    "checked_numbers": 13
+  },
+  "reference": "cube=18.750m3, cap_ideal=2.94524m2, vol_ideal=2.86342m3 (<0.3%)",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

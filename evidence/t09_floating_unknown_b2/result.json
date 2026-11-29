@@ -1,0 +1,51 @@
+{
+  "task": "t09",
+  "variant": "floating_unknown",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t09_floating_unknown_b2",
+  "turns": 0,
+  "elapsed_s": 0.627,
+  "identified_count": 15,
+  "unknown_count": 0,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p06",
+      "p08"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "door_frame": [
+      "p04",
+      "p09",
+      "p16"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "picture_frame": [
+      "p10",
+      "p_float"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "reference": "t09 (floating_unknown)",
+  "passed_acceptance": false,
+  "failure_reason": "b2_misclassified_floating_frame_without_host_wall"
+}

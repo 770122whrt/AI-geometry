@@ -1,0 +1,209 @@
+{
+  "task_id": "t08",
+  "task_number": "Task 08",
+  "title": "门扇与门把手 0°→90° 连续扫掠碰撞检测（状态 1 与状态 2）",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "sweep_collision",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 38,
+  "turns": 37,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 77,
+    "checked_numbers": 138
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_top.png",
+      "verdicts": [
+        {
+          "claim": "A chair-shaped object sits in the room on the floor in front of the left wall opening",
+          "verdict": "agree",
+          "reason": "A small tan chair-like object is visible inside the room near the left wall/opening area."
+        },
+        {
+          "claim": "A thin door leaf panel is rotated away from the left wall opening into the room",
+          "verdict": "agree",
+          "reason": "A thin panel extends diagonally inward from the left wall opening, consistent with an open door leaf."
+        },
+        {
+          "claim": "The door leaf does not touch or overlap the chair in this view",
+          "verdict": "agree",
+          "reason": "The door panel and the chair occupy separate areas with clear visual separation."
+        }
+      ],
+      "usage": {
+        "input_tokens": 642,
+        "output_tokens": 894,
+        "total_tokens": 1536
+      },
+      "latency_ms": 5695.33
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/state2_top.png",
+      "verdicts": [
+        {
+          "claim": "The chair is located close to the left wall doorway opening, shifted toward the front (open) edge of the room compared with a centered position",
+          "verdict": "agree",
+          "reason": "The chair footprint sits immediately next to the left wall near the door hinge area, and it is clearly below the vertical midpoint of the room, i.e., displaced toward the open front (v=0) edge rather than centered."
+        },
+        {
+          "claim": "The open door leaf panel visibly overlaps or touches the chair footprint in this top view",
+          "verdict": "agree",
+          "reason": "The thin door leaf lines run from the left wall and terminate at the chair's lower-left corner (near p12), visibly touching/overlapping the chair footprint outline."
+        },
+        {
+          "claim": "The chair remains inside the room floor boundary and its long axis is parallel to the left wall",
+          "verdict": "agree",
+          "reason": "The chair lies well within the gray floor rectangle, away from all wall edges, and its footprint is axis-aligned with the room, with its longer dimension running parallel to the left wall."
+        }
+      ],
+      "usage": {
+        "input_tokens": 657,
+        "output_tokens": 7218,
+        "total_tokens": 7875
+      },
+      "latency_ms": 39556.93
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "state2",
+      "filename": "state2_chair_u055_v095.glb",
+      "glb_path": "state2_chair_u055_v095.glb",
+      "part_ids": [
+        "p03",
+        "p05",
+        "p06",
+        "p08",
+        "p12",
+        "p02",
+        "p15"
+      ],
+      "expected_volume_m3": 9.508794,
+      "expected_area_m2": 127.555885,
+      "volume_diff_m3": 3.9e-07,
+      "area_diff_m2": 4.1e-08,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "state2_chair_u055_v095.glb",
+        "vertex_count": 410,
+        "face_count": 800,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.508794,
+        "surface_area_m2": 127.555885,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.428012,
+          4.485844,
+          3.12
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 522.234,
+  "finish_summary": "状态1（椅子原位）门扇扫掠全程无接触，最小净距 0.083528 m；状态2（椅子中心 u=0.55, v=0.95）首次接触角 20.9°，实体重叠区间 20.99°–77.12°。",
+  "out_dir": "t08"
+}

@@ -1,0 +1,339 @@
+{
+  "task": "t01",
+  "variant": "yaw33_translate",
+  "mode": "scripted",
+  "model": "scripted",
+  "run_id": "t01_yaw33_translate",
+  "turns": 3,
+  "elapsed_s": 3.0,
+  "before": {
+    "frame_origin_world_m": [
+      4.6,
+      0.0,
+      2.0
+    ],
+    "door_center_uv_m": [
+      0.0,
+      0.95
+    ],
+    "chair_center_uv_m": [
+      0.7,
+      1.62
+    ],
+    "delta_u_m": 0.7,
+    "delta_v_m": 0.67,
+    "abs_delta_u_m": 0.7,
+    "abs_delta_v_m": 0.67,
+    "lr_side": "right",
+    "fb_side": "back",
+    "distance_2d_m": 0.968968,
+    "surface_distances": [
+      {
+        "target": "door_leaf",
+        "part_id": "p12",
+        "distance_m": 0.46997,
+        "kdtree_distance_m": 0.470229,
+        "discrepancy_m": 0.00026
+      },
+      {
+        "target": "window_frame",
+        "part_id": "p01",
+        "distance_m": 2.276666,
+        "kdtree_distance_m": 2.276666,
+        "discrepancy_m": 0.0
+      },
+      {
+        "target": "picture_frame",
+        "part_id": "p10",
+        "distance_m": 3.801856,
+        "kdtree_distance_m": 3.801873,
+        "discrepancy_m": 1.7e-05
+      }
+    ],
+    "sorted_order": [
+      "door_leaf",
+      "window_frame",
+      "picture_frame"
+    ],
+    "cross_check_max_diff_m": 0.00026,
+    "cross_check_passed": true,
+    "door_wall_angle_deg": 65.000012,
+    "host_wall_part_id": "p05",
+    "door_leaf_part_id": "p12",
+    "world_centroids_m": {
+      "floor": [
+        7.0,
+        -0.06,
+        0.0
+      ],
+      "chair": [
+        5.3,
+        0.450444,
+        0.32315
+      ],
+      "door_leaf": [
+        5.033775,
+        1.025,
+        1.304048
+      ],
+      "window_frame": [
+        7.0,
+        1.6,
+        -2.1
+      ],
+      "picture_frame": [
+        9.360001,
+        1.65,
+        -0.12
+      ],
+      "host_wall": [
+        4.5,
+        1.582423,
+        -0.150512
+      ]
+    }
+  },
+  "rotation": {
+    "angle_deg": 33.0,
+    "translation_m": [
+      3.5,
+      0.0,
+      -2.2
+    ],
+    "pivot_world_m": [
+      4.6,
+      0.0,
+      2.0
+    ],
+    "axis_world": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "after": {
+      "frame_origin_world_m": [
+        8.1,
+        0.0,
+        -0.2
+      ],
+      "door_center_uv_m": [
+        0.0,
+        0.95
+      ],
+      "chair_center_uv_m": [
+        0.7,
+        1.62
+      ],
+      "delta_u_m": 0.7,
+      "delta_v_m": 0.67,
+      "abs_delta_u_m": 0.7,
+      "abs_delta_v_m": 0.67,
+      "lr_side": "right",
+      "fb_side": "back",
+      "distance_2d_m": 0.968968,
+      "surface_distances": [
+        {
+          "target": "door_leaf",
+          "part_id": "p12",
+          "distance_m": 0.46997,
+          "kdtree_distance_m": 0.470229,
+          "discrepancy_m": 0.00026
+        },
+        {
+          "target": "window_frame",
+          "part_id": "p01",
+          "distance_m": 2.276666,
+          "kdtree_distance_m": 2.276666,
+          "discrepancy_m": 0.0
+        },
+        {
+          "target": "picture_frame",
+          "part_id": "p10",
+          "distance_m": 3.801856,
+          "kdtree_distance_m": 3.801873,
+          "discrepancy_m": 1.7e-05
+        }
+      ],
+      "sorted_order": [
+        "door_leaf",
+        "window_frame",
+        "picture_frame"
+      ],
+      "cross_check_max_diff_m": 0.00026,
+      "cross_check_passed": true,
+      "door_wall_angle_deg": 65.000012,
+      "host_wall_part_id": "p05",
+      "door_leaf_part_id": "p12",
+      "world_centroids_m": {
+        "floor": [
+          9.023531,
+          -0.06,
+          -3.184475
+        ],
+        "chair": [
+          7.773791,
+          0.450444,
+          -1.987572
+        ],
+        "door_leaf": [
+          8.084752,
+          1.025,
+          -1.019926
+        ],
+        "window_frame": [
+          7.879789,
+          1.6,
+          -4.945683
+        ],
+        "picture_frame": [
+          10.937438,
+          1.65,
+          -4.570464
+        ],
+        "host_wall": [
+          6.84488,
+          1.582423,
+          -1.949107
+        ]
+      }
+    },
+    "world_coord_comparisons": {
+      "floor": {
+        "before_world_m": [
+          7.0,
+          -0.06,
+          0.0
+        ],
+        "after_world_m": [
+          9.023531,
+          -0.06,
+          -3.184475
+        ],
+        "analytic_expected_m": [
+          9.023531,
+          -0.06,
+          -3.184475
+        ],
+        "world_error_m": 0.0
+      },
+      "chair": {
+        "before_world_m": [
+          5.3,
+          0.450444,
+          0.32315
+        ],
+        "after_world_m": [
+          7.773791,
+          0.450444,
+          -1.987572
+        ],
+        "analytic_expected_m": [
+          7.773791,
+          0.450444,
+          -1.987572
+        ],
+        "world_error_m": 0.0
+      },
+      "door_leaf": {
+        "before_world_m": [
+          5.033775,
+          1.025,
+          1.304048
+        ],
+        "after_world_m": [
+          8.084752,
+          1.025,
+          -1.019926
+        ],
+        "analytic_expected_m": [
+          8.084752,
+          1.025,
+          -1.019925
+        ],
+        "world_error_m": 1e-06
+      },
+      "window_frame": {
+        "before_world_m": [
+          7.0,
+          1.6,
+          -2.1
+        ],
+        "after_world_m": [
+          7.879789,
+          1.6,
+          -4.945683
+        ],
+        "analytic_expected_m": [
+          7.879789,
+          1.6,
+          -4.945683
+        ],
+        "world_error_m": 0.0
+      },
+      "picture_frame": {
+        "before_world_m": [
+          9.360001,
+          1.65,
+          -0.12
+        ],
+        "after_world_m": [
+          10.937438,
+          1.65,
+          -4.570464
+        ],
+        "analytic_expected_m": [
+          10.937438,
+          1.65,
+          -4.570464
+        ],
+        "world_error_m": 0.0
+      },
+      "host_wall": {
+        "before_world_m": [
+          4.5,
+          1.582423,
+          -0.150512
+        ],
+        "after_world_m": [
+          6.84488,
+          1.582423,
+          -1.949107
+        ],
+        "analytic_expected_m": [
+          6.84488,
+          1.582423,
+          -1.949107
+        ],
+        "world_error_m": 0.0
+      }
+    },
+    "changed_world_axes": [
+      "x",
+      "z"
+    ],
+    "unchanged_world_axes": [
+      "y"
+    ],
+    "max_world_coord_error_m": 1e-06,
+    "delta_u_diff_m": 0.0,
+    "delta_v_diff_m": 0.0,
+    "distance_2d_diff_m": 0.0,
+    "surface_distance_diffs_m": {
+      "door_leaf": 0.0,
+      "window_frame": 0.0,
+      "picture_frame": 0.0
+    },
+    "max_relative_dist_diff_m": 0.0,
+    "angle_diff_deg": 0.0,
+    "order_unchanged": true,
+    "sides_unchanged": true,
+    "invariance_passed": true
+  },
+  "provenance": {
+    "checked_refs": 18,
+    "checked_numbers": 69
+  },
+  "reference": "rel_invariance<=1mm/0.1deg, world_err<=1mm, xcheck<=1mm",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

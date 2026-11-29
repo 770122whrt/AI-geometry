@@ -1,0 +1,302 @@
+{
+  "task_id": "t05",
+  "task_number": "Task 05",
+  "title": "椅子三种摆放位置多分支对比、最优选择与违规分支平移修复验证",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "annotate_part",
+    "build_scene_graph",
+    "evaluate_constraints",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "sweep_collision",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 50,
+  "turns": 40,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 107,
+    "checked_numbers": 169
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 3,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/repair_pos1_top.png",
+      "verdicts": [
+        {
+          "claim": "The chair footprint is a rectangle located away from the left wall, not touching any wall",
+          "verdict": "agree",
+          "reason": "The small rectangular footprint is visibly separated from the left wall and all other walls, with clear floor space around it."
+        },
+        {
+          "claim": "The chair is positioned on the room floor near the left-center of the room",
+          "verdict": "agree",
+          "reason": "The chair footprint appears within the room floor area, offset to the left of center."
+        },
+        {
+          "claim": "The chair is a single rectangular footprint that does not overlap any wall slab",
+          "verdict": "agree",
+          "reason": "The chair is shown as one rectangular footprint with no visible intersection or overlap with any wall slab."
+        }
+      ],
+      "usage": {
+        "input_tokens": 641,
+        "output_tokens": 283,
+        "total_tokens": 924
+      },
+      "latency_ms": 1962.79
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/pos2_top.png",
+      "verdicts": [
+        {
+          "claim": "The chair footprint sits on the floor away from all walls",
+          "verdict": "agree",
+          "reason": "The small square chair footprint is located in the interior of the large gray floor area, with clear space between it and the labeled left, right, and back walls."
+        },
+        {
+          "claim": "The chair footprint is separated from the left wall by a visible gap",
+          "verdict": "agree",
+          "reason": "There is a distinct gray floor area between the left wall boundary and the left edge of the chair footprint."
+        },
+        {
+          "claim": "The chair footprint does not intersect the back or right wall",
+          "verdict": "agree",
+          "reason": "The chair footprint is positioned well inward from both the top back wall and the right wall, with no overlap."
+        }
+      ],
+      "usage": {
+        "input_tokens": 630,
+        "output_tokens": 601,
+        "total_tokens": 1231
+      },
+      "latency_ms": 3331.87
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/repair_pos1_alt_v2_top.png",
+      "verdicts": [
+        {
+          "claim": "The chair footprint is located further from the front (open) edge and does not touch any wall",
+          "verdict": "agree",
+          "reason": "The chair outline sits in the upper-left region of the plan, well away from the OPEN FRONT edge at the bottom, and a visible gap separates it from the LEFT WALL and all other walls."
+        },
+        {
+          "claim": "The chair footprint lies entirely on the floor slab with clear space around it",
+          "verdict": "agree",
+          "reason": "The chair symbol is fully inside the gray floor area, with unoccupied floor visible on all sides between it and the walls."
+        }
+      ],
+      "usage": {
+        "input_tokens": 625,
+        "output_tokens": 461,
+        "total_tokens": 1086
+      },
+      "latency_ms": 2448.68
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "pos2",
+      "filename": "task05_pos2_selected.glb",
+      "glb_path": "task05_pos2_selected.glb",
+      "part_ids": [
+        "p03",
+        "p05",
+        "p06",
+        "p08",
+        "p15"
+      ],
+      "expected_volume_m3": 9.437164,
+      "expected_area_m2": 123.735108,
+      "volume_diff_m3": 3.4e-07,
+      "area_diff_m2": 4.7e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "task05_pos2_selected.glb",
+        "vertex_count": 136,
+        "face_count": 260,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.437164,
+        "surface_area_m2": 123.735108,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.200001,
+          4.2,
+          3.12
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    },
+    {
+      "branch_id": "repair_pos1",
+      "filename": "task05_repair_pos1.glb",
+      "glb_path": "task05_repair_pos1.glb",
+      "part_ids": [
+        "p03",
+        "p05",
+        "p06",
+        "p08",
+        "p15"
+      ],
+      "expected_volume_m3": 9.437164,
+      "expected_area_m2": 123.735108,
+      "volume_diff_m3": 3.4e-07,
+      "area_diff_m2": 4.7e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "task05_repair_pos1.glb",
+        "vertex_count": 136,
+        "face_count": 260,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.437164,
+        "surface_area_m2": 123.735108,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.200001,
+          4.2,
+          3.12
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 287.823,
+  "finish_summary": "Model C：位置 2 与位置 3 四项规则全通过，位置 1 门洞净距仅 0.4700 m 未通过；位置 1 向右(+u)平移 0.60 m 至 u=1.30 后四项全通过（门距 1.0700 m）。因位移最小（0.9000 m < 0.9276 m），推荐位置 2。",
+  "out_dir": "t05"
+}

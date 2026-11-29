@@ -1,0 +1,23 @@
+{
+  "task": "t03a",
+  "variant": "area_1_2",
+  "mode": "scripted",
+  "model": "scripted",
+  "run_id": "t03a_area_1_2",
+  "turns": 2,
+  "elapsed_s": 0.577,
+  "cube_volume_m3": 15.625,
+  "sphere_mesh_volume_m3": 4.184582,
+  "sphere_ideal_volume_m3": 4.188782,
+  "sphere_vol_rel_err_pct": 0.1003,
+  "target_area_m2": 1.2,
+  "section_ideal_height_m": 0.213853,
+  "section_mesh_height_m": 0.214323,
+  "provenance": {
+    "checked_refs": 3,
+    "checked_numbers": 9
+  },
+  "reference": "cube=15.625m3, sphere_err<0.3%, h_ideal=0.21385m",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

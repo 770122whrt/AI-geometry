@@ -1,0 +1,894 @@
+{
+  "room_group_id": "g1",
+  "enclosure_group_id": "g1",
+  "room_semantic_name": "unknown",
+  "missing_information": [
+    "room_name_or_number",
+    "functional_category_metadata"
+  ],
+  "furniture_enclosure": {
+    "p15": {
+      "enclosure_group_id": "g1",
+      "room_semantic_name": "unknown",
+      "missing_information": [
+        "room_name_or_number",
+        "functional_category_metadata"
+      ],
+      "local_bounds_uvh_m": [
+        [
+          0.47,
+          1.37,
+          0.0
+        ],
+        [
+          0.93,
+          1.87,
+          0.9
+        ]
+      ]
+    }
+  },
+  "frame": {
+    "origin": [
+      4.6,
+      0.0,
+      2.0
+    ],
+    "u_axis": [
+      1.0,
+      0.0,
+      0.0
+    ],
+    "v_axis": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "up_axis": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "net_width_m": 4.8,
+    "net_depth_m": 4.0,
+    "wall_height_m": 3.0,
+    "left_wall_id": "p05",
+    "right_wall_id": "p06",
+    "back_wall_id": "p08",
+    "front_wall_id": null,
+    "frame_ambiguity": null
+  },
+  "openings": [
+    {
+      "wall_part_id": "p05",
+      "wall_side": "left",
+      "width_m": 1.0,
+      "height_m": 2.1,
+      "sill_height_m": 0.0,
+      "head_height_m": 2.1,
+      "touches_floor": true,
+      "span_min_m": 0.45,
+      "span_max_m": 1.45,
+      "threshold_p0_uv": [
+        0.0,
+        0.45
+      ],
+      "threshold_p1_uv": [
+        0.0,
+        1.45
+      ],
+      "area_m2": 2.1
+    },
+    {
+      "wall_part_id": "p08",
+      "wall_side": "back",
+      "width_m": 1.4,
+      "height_m": 1.4,
+      "sill_height_m": 0.9,
+      "head_height_m": 2.3,
+      "touches_floor": false,
+      "span_min_m": 1.7,
+      "span_max_m": 3.1,
+      "threshold_p0_uv": [
+        1.7,
+        4.0
+      ],
+      "threshold_p1_uv": [
+        3.1,
+        4.0
+      ],
+      "area_m2": 1.96
+    }
+  ],
+  "identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "room_shell",
+      "host_wall_side": "floor",
+      "confidence": "high",
+      "evidence": "Horizontal thin slab 4.8x4.0x0.12 m, elev [-0.12,0.00] m, top face h=0, supports walls p05/p06/p08 and chair p15 (face_contact, contact_area 0.0121 m^2) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_04_WQFQTYOi9MyywoAcGX7b7824]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [4.5,1.5824,-0.1505]; hosts one floor-level through-opening 1.00x2.10 m with sill=0.00 m (door cutout) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_VXizZ2f0NAh9ezgc1KTr6346]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Vertical slab 5.2x3.0x0.2 m elev [0,3] m at centroid [7.0,1.4912,-2.1]; hosts one elevated through-opening 1.40x1.40 m with sill=0.90 m (window cutout), overlapped by p01/p14 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_dLrr4GpH2wfP5IeO5w2H9604][#call_04_En7k230dAwHx5OMmlbCA7611]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [9.5,1.5,0.0]; inspect_slab_features reports no matching openings (solid); carries picture assembly p07/p10 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_X7MasEloTi7y5w6Z6vLq5878][#call_06_c3xgyNp4JhOetXjyMR9g9528]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Thin vertical panel 2.03x0.88x0.04 m (elev 0.010-2.040 m, thin along wall normal), dist 0.0603 m from left wall p05, overlaps door opening (sill 0.0 m, wh 1.0x2.10); nests between jamb p16 (0.0088 m) and lintel p09 (0.0100 m); carries handle p02 (solid_overlap, 0.0000091 m^3) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_03_3BBcCNfpsrC50v1C2sNK8099][#call_01_8IyOXxhZMHbU3vFNUtHW0861]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "7 mm-scale solid, analytic sphere match R=0.035 m (vol err 2.8%), solid_overlap with door leaf p12 (inter_vol 0.0000091 m^3) at 1.0 m height — handle knob on leaf [#call_01_AU4rgkBCacfJx884JYIO5313][#call_01_8IyOXxhZMHbU3vFNUtHW0861]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Jamb mullion 2.10x0.26x0.05 m spanning elev 0-2.10 m; embedded 0.20 m into left wall p05 and overlaps the floor-level opening; congruent to p16 (sym_err 0.0, scale 1.0) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_dLNFUCNimjPQceyTCqFX6465][#call_03_hlQFxHCG7EJ6JGBx55p14015]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Second jamb mullion 2.10x0.26x0.05 m, elev 0-2.10 m; embedded 0.20 m into left wall p05, overlaps floor-level opening; congruent with p04 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_rCxUiQPugtGnXvjG68vLP5769][#call_03_hlQFxHCG7EJ6JGBx55p14015]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_lintel",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Horizontal bar 0.90x0.26x0.05 m at elev 2.05-2.10 m, embedded 0.20 m in left wall p05, spans above door opening (top of 2.10 m opening), face_contact with jamb p04 (contact_area 0.013 m^2, 90 deg) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_ElRulD4uf7JgWz2nMp5p9194][#call_05_mlxrmvvJdOCD4gL0NQ6a6185]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p01",
+      "source_part_id": "p01",
+      "is_subregion": false,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Hollow surround 1.40x1.40x0.24 m elev 0.90-2.30 m, embedded 0.20 m in back wall p08 and exactly overlaps the elevated through-opening 1.40x1.40 m sill 0.90 m; encloses pane p14 (face_contact, contact_area 0.1024 m^2) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_En7k230dAwHx5OMmlbCA7611][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Thin pane 1.28x1.28x0.02 m elev 0.96-2.24 m, inset 0.06 m from back wall p08, coplanar face_contact with frame p01 (90 deg, contact_area 0.1024 m^2); sits inside the 1.40x1.40 m elevated opening [#call_01_AU4rgkBCacfJx884JYIO5313][#call_05_SH5N44E3DGOmCXzkIfO95455][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_frame",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Rectangular thin ring 1.04x0.74x0.025 m elev 1.28-2.02 m, 0.015 m from solid right wall p06, overlaps_through_opening=False; face_contact with panel p10 (contact_area 0.0890 m^2, 0 deg) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_06_c3xgyNp4JhOetXjyMR9g9528][#call_02_iyDh5rz0tAicFXO09wTE5876]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p10",
+      "source_part_id": "p10",
+      "is_subregion": false,
+      "role": "picture_panel",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Solid panel 1.20x0.90x0.08 m elev 1.20-2.10 m nested in picture frame p07 (face_contact 0.089 m^2) and touching right wall p06 (dist 0.0000 m, no through-opening) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_07_Rg3J5vtPBXbQdKPE0baj9592][#call_02_iyDh5rz0tAicFXO09wTE5876]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Freestanding furniture 0.90x0.50x0.46 m elev 0-0.90 m, face_contact on floor p03 top (h=0, contact_area 0.0121 m^2, fp_overlap 0.2300 m^2), no wall attachment; 5th nearest neighbor is floor; seat/back multi-level (up_faces=2, down_faces=3) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_WQFQTYOi9MyywoAcGX7b7824]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p11",
+      "source_part_id": "p11",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g2; 2.5 m cube at centroid [-5.25,1.25,0.0], 8.60 m surface distance from room floor p03 — not part of the room enclosure, no role in room [#call_00_Yiffv28sbrlBUsbkCWGM7266][#call_01_IyJ1Ta4ANpLLdYPHbJUX1040]",
+      "missing_info": "Separate model group g2, 8.60 m from room; lacks any room-attachment evidence, and no metadata to name it."
+    },
+    {
+      "target_id": "p17",
+      "source_part_id": "p17",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g2; analytic sphere R=1.000 m (vol err 0.101%), 0.80 m from p11, far outside room — no room role [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g2 sphere; no room attachment and no naming metadata."
+    },
+    {
+      "target_id": "p13",
+      "source_part_id": "p13",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g3; 4.40x2.02x1.99 m body elev 1.10-5.50 m, 2.60 m from left wall p05; outside room enclosure [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g3 above/outside the room shell; no room-attachment evidence, no metadata."
+    },
+    {
+      "target_id": "p18",
+      "source_part_id": "p18",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g3; 3.60x3.00x0.60 m plinth/base elev 0-0.60 m beneath p13; outside room enclosure, not touching floor p03 footprint interior [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g3 base; no room-attachment evidence, no metadata."
+    }
+  ],
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "left_wall": [
+      "p05"
+    ],
+    "wall": [
+      "p05",
+      "p08",
+      "p06"
+    ],
+    "back_wall": [
+      "p08"
+    ],
+    "right_wall": [
+      "p06"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "door_jamb": [
+      "p04",
+      "p16"
+    ],
+    "door_lintel": [
+      "p09"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "picture_frame": [
+      "p07"
+    ],
+    "picture_panel": [
+      "p10"
+    ],
+    "chair": [
+      "p15"
+    ],
+    "unknown": [
+      "p11",
+      "p17",
+      "p13",
+      "p18"
+    ]
+  },
+  "scene_graph": {
+    "up_axis": [
+      -0.0,
+      1.0,
+      -0.0
+    ],
+    "stories": [
+      {
+        "story_id": "story_0",
+        "level_index": 0,
+        "elevation_m": 0.0,
+        "slab_part_ids": [
+          "p03"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "building_0",
+        "kind": "building",
+        "parent_id": null,
+        "metrics": {
+          "group_id": "g1",
+          "story_count": 1
+        }
+      },
+      {
+        "node_id": "story_0",
+        "kind": "story",
+        "parent_id": "building_0",
+        "metrics": {
+          "level_index": 0,
+          "elevation_m": 0.0
+        }
+      },
+      {
+        "node_id": "room_1",
+        "kind": "room",
+        "parent_id": "story_0",
+        "frame": {
+          "origin": [
+            4.6,
+            0.0,
+            2.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "v_axis": [
+            0.0,
+            0.0,
+            -1.0
+          ],
+          "up_axis": [
+            -0.0,
+            1.0,
+            -0.0
+          ],
+          "net_width_m": 4.8,
+          "net_depth_m": 4.0,
+          "wall_height_m": 3.0,
+          "left_wall_id": "p05",
+          "right_wall_id": "p06",
+          "back_wall_id": "p08",
+          "front_wall_id": null,
+          "frame_ambiguity": null
+        },
+        "metrics": {
+          "enclosure_group_id": "g1",
+          "room_semantic_name": "unknown",
+          "missing_information": [
+            "room_name_or_number",
+            "functional_category_metadata"
+          ],
+          "net_width_m": 4.8,
+          "net_depth_m": 4.0,
+          "wall_height_m": 3.0,
+          "opening_count": 2
+        }
+      },
+      {
+        "node_id": "room_1:asm:room_shell",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "room_shell"
+      },
+      {
+        "node_id": "part:p03",
+        "kind": "part",
+        "parent_id": "room_1:asm:room_shell",
+        "role": "floor",
+        "geometry_ref": "p03",
+        "evidence": "Horizontal thin slab 4.8x4.0x0.12 m, elev [-0.12,0.00] m, top face h=0, supports walls p05/p06/p08 and chair p15 (face_contact, contact_area 0.0121 m^2) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_04_WQFQTYOi9MyywoAcGX7b7824]"
+      },
+      {
+        "node_id": "part:p05",
+        "kind": "part",
+        "parent_id": "room_1:asm:room_shell",
+        "role": "left_wall",
+        "geometry_ref": "p05",
+        "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [4.5,1.5824,-0.1505]; hosts one floor-level through-opening 1.00x2.10 m with sill=0.00 m (door cutout) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_VXizZ2f0NAh9ezgc1KTr6346]"
+      },
+      {
+        "node_id": "part:p08",
+        "kind": "part",
+        "parent_id": "room_1:asm:room_shell",
+        "role": "back_wall",
+        "geometry_ref": "p08",
+        "evidence": "Vertical slab 5.2x3.0x0.2 m elev [0,3] m at centroid [7.0,1.4912,-2.1]; hosts one elevated through-opening 1.40x1.40 m with sill=0.90 m (window cutout), overlapped by p01/p14 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_dLrr4GpH2wfP5IeO5w2H9604][#call_04_En7k230dAwHx5OMmlbCA7611]"
+      },
+      {
+        "node_id": "part:p06",
+        "kind": "part",
+        "parent_id": "room_1:asm:room_shell",
+        "role": "right_wall",
+        "geometry_ref": "p06",
+        "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [9.5,1.5,0.0]; inspect_slab_features reports no matching openings (solid); carries picture assembly p07/p10 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_X7MasEloTi7y5w6Z6vLq5878][#call_06_c3xgyNp4JhOetXjyMR9g9528]"
+      },
+      {
+        "node_id": "room_1:asm:door",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "door"
+      },
+      {
+        "node_id": "part:p12",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_leaf",
+        "geometry_ref": "p12",
+        "evidence": "Thin vertical panel 2.03x0.88x0.04 m (elev 0.010-2.040 m, thin along wall normal), dist 0.0603 m from left wall p05, overlaps door opening (sill 0.0 m, wh 1.0x2.10); nests between jamb p16 (0.0088 m) and lintel p09 (0.0100 m); carries handle p02 (solid_overlap, 0.0000091 m^3) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_03_3BBcCNfpsrC50v1C2sNK8099][#call_01_8IyOXxhZMHbU3vFNUtHW0861]"
+      },
+      {
+        "node_id": "part:p02",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_handle",
+        "geometry_ref": "p02",
+        "evidence": "7 mm-scale solid, analytic sphere match R=0.035 m (vol err 2.8%), solid_overlap with door leaf p12 (inter_vol 0.0000091 m^3) at 1.0 m height — handle knob on leaf [#call_01_AU4rgkBCacfJx884JYIO5313][#call_01_8IyOXxhZMHbU3vFNUtHW0861]"
+      },
+      {
+        "node_id": "part:p04",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_jamb",
+        "geometry_ref": "p04",
+        "evidence": "Jamb mullion 2.10x0.26x0.05 m spanning elev 0-2.10 m; embedded 0.20 m into left wall p05 and overlaps the floor-level opening; congruent to p16 (sym_err 0.0, scale 1.0) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_dLNFUCNimjPQceyTCqFX6465][#call_03_hlQFxHCG7EJ6JGBx55p14015]"
+      },
+      {
+        "node_id": "part:p16",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_jamb",
+        "geometry_ref": "p16",
+        "evidence": "Second jamb mullion 2.10x0.26x0.05 m, elev 0-2.10 m; embedded 0.20 m into left wall p05, overlaps floor-level opening; congruent with p04 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_rCxUiQPugtGnXvjG68vLP5769][#call_03_hlQFxHCG7EJ6JGBx55p14015]"
+      },
+      {
+        "node_id": "part:p09",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_lintel",
+        "geometry_ref": "p09",
+        "evidence": "Horizontal bar 0.90x0.26x0.05 m at elev 2.05-2.10 m, embedded 0.20 m in left wall p05, spans above door opening (top of 2.10 m opening), face_contact with jamb p04 (contact_area 0.013 m^2, 90 deg) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_ElRulD4uf7JgWz2nMp5p9194][#call_05_mlxrmvvJdOCD4gL0NQ6a6185]"
+      },
+      {
+        "node_id": "room_1:asm:window",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "window"
+      },
+      {
+        "node_id": "part:p01",
+        "kind": "part",
+        "parent_id": "room_1:asm:window",
+        "role": "window_frame",
+        "geometry_ref": "p01",
+        "evidence": "Hollow surround 1.40x1.40x0.24 m elev 0.90-2.30 m, embedded 0.20 m in back wall p08 and exactly overlaps the elevated through-opening 1.40x1.40 m sill 0.90 m; encloses pane p14 (face_contact, contact_area 0.1024 m^2) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_En7k230dAwHx5OMmlbCA7611][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]"
+      },
+      {
+        "node_id": "part:p14",
+        "kind": "part",
+        "parent_id": "room_1:asm:window",
+        "role": "window_glass",
+        "geometry_ref": "p14",
+        "evidence": "Thin pane 1.28x1.28x0.02 m elev 0.96-2.24 m, inset 0.06 m from back wall p08, coplanar face_contact with frame p01 (90 deg, contact_area 0.1024 m^2); sits inside the 1.40x1.40 m elevated opening [#call_01_AU4rgkBCacfJx884JYIO5313][#call_05_SH5N44E3DGOmCXzkIfO95455][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]"
+      },
+      {
+        "node_id": "room_1:asm:picture",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "picture"
+      },
+      {
+        "node_id": "part:p07",
+        "kind": "part",
+        "parent_id": "room_1:asm:picture",
+        "role": "picture_frame",
+        "geometry_ref": "p07",
+        "evidence": "Rectangular thin ring 1.04x0.74x0.025 m elev 1.28-2.02 m, 0.015 m from solid right wall p06, overlaps_through_opening=False; face_contact with panel p10 (contact_area 0.0890 m^2, 0 deg) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_06_c3xgyNp4JhOetXjyMR9g9528][#call_02_iyDh5rz0tAicFXO09wTE5876]"
+      },
+      {
+        "node_id": "part:p10",
+        "kind": "part",
+        "parent_id": "room_1:asm:picture",
+        "role": "picture_panel",
+        "geometry_ref": "p10",
+        "evidence": "Solid panel 1.20x0.90x0.08 m elev 1.20-2.10 m nested in picture frame p07 (face_contact 0.089 m^2) and touching right wall p06 (dist 0.0000 m, no through-opening) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_07_Rg3J5vtPBXbQdKPE0baj9592][#call_02_iyDh5rz0tAicFXO09wTE5876]"
+      },
+      {
+        "node_id": "room_1:asm:chair",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "chair"
+      },
+      {
+        "node_id": "part:p15",
+        "kind": "part",
+        "parent_id": "room_1:asm:chair",
+        "role": "chair",
+        "geometry_ref": "p15",
+        "metrics": {
+          "enclosure_group_id": "g1",
+          "room_semantic_name": "unknown",
+          "missing_information": [
+            "room_name_or_number",
+            "functional_category_metadata"
+          ],
+          "local_bounds_uvh_m": [
+            [
+              0.47,
+              1.37,
+              0.0
+            ],
+            [
+              0.93,
+              1.87,
+              0.9
+            ]
+          ]
+        },
+        "evidence": "Freestanding furniture 0.90x0.50x0.46 m elev 0-0.90 m, face_contact on floor p03 top (h=0, contact_area 0.0121 m^2, fp_overlap 0.2300 m^2), no wall attachment; 5th nearest neighbor is floor; seat/back multi-level (up_faces=2, down_faces=3) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_WQFQTYOi9MyywoAcGX7b7824]"
+      },
+      {
+        "node_id": "building_0:asm:unknown",
+        "kind": "assembly",
+        "parent_id": "building_0",
+        "role": "unknown"
+      },
+      {
+        "node_id": "part:p11",
+        "kind": "part",
+        "parent_id": "building_0:asm:unknown",
+        "role": "unknown",
+        "geometry_ref": "p11",
+        "evidence": "Separate spatial group g2; 2.5 m cube at centroid [-5.25,1.25,0.0], 8.60 m surface distance from room floor p03 — not part of the room enclosure, no role in room [#call_00_Yiffv28sbrlBUsbkCWGM7266][#call_01_IyJ1Ta4ANpLLdYPHbJUX1040]",
+        "missing_info": "Separate model group g2, 8.60 m from room; lacks any room-attachment evidence, and no metadata to name it."
+      },
+      {
+        "node_id": "part:p17",
+        "kind": "part",
+        "parent_id": "building_0:asm:unknown",
+        "role": "unknown",
+        "geometry_ref": "p17",
+        "evidence": "Separate spatial group g2; analytic sphere R=1.000 m (vol err 0.101%), 0.80 m from p11, far outside room — no room role [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+        "missing_info": "Separate model group g2 sphere; no room attachment and no naming metadata."
+      },
+      {
+        "node_id": "part:p13",
+        "kind": "part",
+        "parent_id": "building_0:asm:unknown",
+        "role": "unknown",
+        "geometry_ref": "p13",
+        "evidence": "Separate spatial group g3; 4.40x2.02x1.99 m body elev 1.10-5.50 m, 2.60 m from left wall p05; outside room enclosure [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+        "missing_info": "Separate model group g3 above/outside the room shell; no room-attachment evidence, no metadata."
+      },
+      {
+        "node_id": "part:p18",
+        "kind": "part",
+        "parent_id": "building_0:asm:unknown",
+        "role": "unknown",
+        "geometry_ref": "p18",
+        "evidence": "Separate spatial group g3; 3.60x3.00x0.60 m plinth/base elev 0-0.60 m beneath p13; outside room enclosure, not touching floor p03 footprint interior [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+        "missing_info": "Separate model group g3 base; no room-attachment evidence, no metadata."
+      }
+    ],
+    "edges": [
+      {
+        "source_id": "building_0",
+        "target_id": "story_0",
+        "relation": "contains"
+      },
+      {
+        "source_id": "story_0",
+        "target_id": "room_1",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:room_shell",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:room_shell",
+        "target_id": "part:p03",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:room_shell",
+        "target_id": "part:p05",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:room_shell",
+        "target_id": "part:p08",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:room_shell",
+        "target_id": "part:p06",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:door",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p12",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p02",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p04",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p16",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p09",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:window",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:window",
+        "target_id": "part:p01",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:window",
+        "target_id": "part:p14",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:picture",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:picture",
+        "target_id": "part:p07",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:picture",
+        "target_id": "part:p10",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:chair",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:chair",
+        "target_id": "part:p15",
+        "relation": "contains"
+      },
+      {
+        "source_id": "building_0",
+        "target_id": "building_0:asm:unknown",
+        "relation": "contains"
+      },
+      {
+        "source_id": "building_0:asm:unknown",
+        "target_id": "part:p11",
+        "relation": "contains"
+      },
+      {
+        "source_id": "building_0:asm:unknown",
+        "target_id": "part:p17",
+        "relation": "contains"
+      },
+      {
+        "source_id": "building_0:asm:unknown",
+        "target_id": "part:p13",
+        "relation": "contains"
+      },
+      {
+        "source_id": "building_0:asm:unknown",
+        "target_id": "part:p18",
+        "relation": "contains"
+      },
+      {
+        "source_id": "part:p12",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p02",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p16",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p09",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p01",
+        "target_id": "part:p08",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p14",
+        "target_id": "part:p08",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p07",
+        "target_id": "part:p06",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p10",
+        "target_id": "part:p06",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p05",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p06",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p08",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p12",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.01
+        }
+      },
+      {
+        "source_id": "part:p15",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p16",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p09",
+        "target_id": "part:p12",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.01
+        }
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p16",
+        "relation": "congruent_to",
+        "metrics": {
+          "shape_relation": "congruent",
+          "aligned_surface_err_m": 0.0
+        }
+      }
+    ]
+  }
+}

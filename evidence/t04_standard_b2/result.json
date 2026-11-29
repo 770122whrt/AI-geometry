@@ -1,0 +1,20 @@
+{
+  "task": "t04",
+  "variant": "standard",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t04_standard_b2",
+  "turns": 0,
+  "elapsed_s": 0.492,
+  "statuses": {
+    "furniture_count": "pass",
+    "footprint_in_floor": "pass",
+    "door_clearance": "fail",
+    "wall_penetration": "pass"
+  },
+  "door_distance_m": 0.47,
+  "threshold_m": 1.0,
+  "reference": "count=pass, footprint=pass, door=fail(0.4700m), wall=pass",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

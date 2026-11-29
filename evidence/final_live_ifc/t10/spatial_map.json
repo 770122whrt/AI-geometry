@@ -1,0 +1,774 @@
+{
+  "room_group_id": "g1",
+  "enclosure_group_id": "g1",
+  "room_semantic_name": "unknown",
+  "missing_information": [
+    "room_name_or_number",
+    "functional_category_metadata"
+  ],
+  "furniture_enclosure": {
+    "p15": {
+      "enclosure_group_id": "g1",
+      "room_semantic_name": "unknown",
+      "missing_information": [
+        "room_name_or_number",
+        "functional_category_metadata"
+      ],
+      "local_bounds_uvh_m": [
+        [
+          0.47,
+          1.37,
+          0.0
+        ],
+        [
+          0.93,
+          1.87,
+          0.9
+        ]
+      ]
+    }
+  },
+  "frame": {
+    "origin": [
+      4.6,
+      -2.0,
+      0.0
+    ],
+    "u_axis": [
+      1.0,
+      0.0,
+      -0.0
+    ],
+    "v_axis": [
+      -0.0,
+      1.0,
+      0.0
+    ],
+    "up_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "net_width_m": 4.8,
+    "net_depth_m": 4.0,
+    "wall_height_m": 3.0,
+    "left_wall_id": "p05",
+    "right_wall_id": "p06",
+    "back_wall_id": "p08",
+    "front_wall_id": null,
+    "frame_ambiguity": null
+  },
+  "openings": [
+    {
+      "wall_part_id": "p05",
+      "wall_side": "left",
+      "width_m": 1.0,
+      "height_m": 2.1,
+      "sill_height_m": 0.0,
+      "head_height_m": 2.1,
+      "touches_floor": true,
+      "span_min_m": 0.45,
+      "span_max_m": 1.45,
+      "threshold_p0_uv": [
+        0.0,
+        0.45
+      ],
+      "threshold_p1_uv": [
+        0.0,
+        1.45
+      ],
+      "area_m2": 2.1
+    },
+    {
+      "wall_part_id": "p08",
+      "wall_side": "back",
+      "width_m": 1.4,
+      "height_m": 1.4,
+      "sill_height_m": 0.9,
+      "head_height_m": 2.3,
+      "touches_floor": false,
+      "span_min_m": 1.7,
+      "span_max_m": 3.1,
+      "threshold_p0_uv": [
+        1.7,
+        4.0
+      ],
+      "threshold_p1_uv": [
+        3.1,
+        4.0
+      ],
+      "area_m2": 1.96
+    }
+  ],
+  "identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "floor",
+      "host_wall_side": null,
+      "evidence": "Largest horizontal supporting slab (area=19.20 m^2).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "wall",
+      "host_wall_side": "left",
+      "evidence": "Vertical slab along left floor boundary (height=3.00 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "wall",
+      "host_wall_side": "right",
+      "evidence": "Vertical slab along right floor boundary (height=3.00 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "wall",
+      "host_wall_side": "back",
+      "evidence": "Vertical slab along back floor boundary (height=3.00 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p01",
+      "source_part_id": "p01",
+      "is_subregion": false,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Seated in elevated opening on back wall (1.40x1.40x0.240 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Adjacent to floor-level opening on left wall (2.10x0.26x0.050 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_canvas",
+      "assembly": "picture_frame",
+      "host_wall_side": "right",
+      "evidence": "Mounted on solid right wall without through-opening (1.04x0.74x0.025 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_frame_header",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Adjacent to floor-level opening on left wall (0.90x0.26x0.050 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p10",
+      "source_part_id": "p10",
+      "is_subregion": false,
+      "role": "picture_frame",
+      "assembly": "picture_frame",
+      "host_wall_side": "right",
+      "evidence": "Mounted on solid right wall without through-opening (1.20x0.90x0.080 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Adjacent to floor-level opening on left wall (2.03x0.88x0.040 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Seated in elevated opening on back wall (1.28x1.28x0.020 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Adjacent to floor-level opening on left wall (2.10x0.26x0.050 m).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Compact hardware on door leaf at h=0.96 m.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "evidence": "Free-standing 3D furniture resting on floor (0.90x0.50x0.46 m).",
+      "missing_info": null
+    }
+  ],
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p06",
+      "p08"
+    ],
+    "left_wall": [
+      "p05"
+    ],
+    "right_wall": [
+      "p06"
+    ],
+    "back_wall": [
+      "p08"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "door_frame_jamb": [
+      "p04",
+      "p16"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "door_frame_header": [
+      "p09"
+    ],
+    "picture_frame": [
+      "p10"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "scene_graph": {
+    "up_axis": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "stories": [
+      {
+        "story_id": "story_0",
+        "level_index": 0,
+        "elevation_m": 0.0,
+        "slab_part_ids": [
+          "p03"
+        ]
+      }
+    ],
+    "nodes": [
+      {
+        "node_id": "building_0",
+        "kind": "building",
+        "parent_id": null,
+        "metrics": {
+          "group_id": "g1",
+          "story_count": 1
+        }
+      },
+      {
+        "node_id": "story_0",
+        "kind": "story",
+        "parent_id": "building_0",
+        "metrics": {
+          "level_index": 0,
+          "elevation_m": 0.0
+        }
+      },
+      {
+        "node_id": "room_1",
+        "kind": "room",
+        "parent_id": "story_0",
+        "frame": {
+          "origin": [
+            4.6,
+            -2.0,
+            0.0
+          ],
+          "u_axis": [
+            1.0,
+            0.0,
+            -0.0
+          ],
+          "v_axis": [
+            -0.0,
+            1.0,
+            0.0
+          ],
+          "up_axis": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "net_width_m": 4.8,
+          "net_depth_m": 4.0,
+          "wall_height_m": 3.0,
+          "left_wall_id": "p05",
+          "right_wall_id": "p06",
+          "back_wall_id": "p08",
+          "front_wall_id": null,
+          "frame_ambiguity": null
+        },
+        "metrics": {
+          "enclosure_group_id": "g1",
+          "room_semantic_name": "unknown",
+          "missing_information": [
+            "room_name_or_number",
+            "functional_category_metadata"
+          ],
+          "net_width_m": 4.8,
+          "net_depth_m": 4.0,
+          "wall_height_m": 3.0,
+          "opening_count": 2
+        }
+      },
+      {
+        "node_id": "room_1:asm:floor",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "floor"
+      },
+      {
+        "node_id": "part:p03",
+        "kind": "part",
+        "parent_id": "room_1:asm:floor",
+        "role": "floor",
+        "geometry_ref": "p03",
+        "evidence": "Largest horizontal supporting slab (area=19.20 m^2)."
+      },
+      {
+        "node_id": "room_1:asm:wall",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "wall"
+      },
+      {
+        "node_id": "part:p05",
+        "kind": "part",
+        "parent_id": "room_1:asm:wall",
+        "role": "left_wall",
+        "geometry_ref": "p05",
+        "evidence": "Vertical slab along left floor boundary (height=3.00 m)."
+      },
+      {
+        "node_id": "part:p06",
+        "kind": "part",
+        "parent_id": "room_1:asm:wall",
+        "role": "right_wall",
+        "geometry_ref": "p06",
+        "evidence": "Vertical slab along right floor boundary (height=3.00 m)."
+      },
+      {
+        "node_id": "part:p08",
+        "kind": "part",
+        "parent_id": "room_1:asm:wall",
+        "role": "back_wall",
+        "geometry_ref": "p08",
+        "evidence": "Vertical slab along back floor boundary (height=3.00 m)."
+      },
+      {
+        "node_id": "room_1:asm:window",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "window"
+      },
+      {
+        "node_id": "part:p01",
+        "kind": "part",
+        "parent_id": "room_1:asm:window",
+        "role": "window_frame",
+        "geometry_ref": "p01",
+        "evidence": "Seated in elevated opening on back wall (1.40x1.40x0.240 m)."
+      },
+      {
+        "node_id": "room_1:asm:door",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "door"
+      },
+      {
+        "node_id": "part:p04",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_frame_jamb",
+        "geometry_ref": "p04",
+        "evidence": "Adjacent to floor-level opening on left wall (2.10x0.26x0.050 m)."
+      },
+      {
+        "node_id": "room_1:asm:picture_frame",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "picture_frame"
+      },
+      {
+        "node_id": "part:p07",
+        "kind": "part",
+        "parent_id": "room_1:asm:picture_frame",
+        "role": "picture_canvas",
+        "geometry_ref": "p07",
+        "evidence": "Mounted on solid right wall without through-opening (1.04x0.74x0.025 m)."
+      },
+      {
+        "node_id": "part:p09",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_frame_header",
+        "geometry_ref": "p09",
+        "evidence": "Adjacent to floor-level opening on left wall (0.90x0.26x0.050 m)."
+      },
+      {
+        "node_id": "part:p10",
+        "kind": "part",
+        "parent_id": "room_1:asm:picture_frame",
+        "role": "picture_frame",
+        "geometry_ref": "p10",
+        "evidence": "Mounted on solid right wall without through-opening (1.20x0.90x0.080 m)."
+      },
+      {
+        "node_id": "part:p12",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_leaf",
+        "geometry_ref": "p12",
+        "evidence": "Adjacent to floor-level opening on left wall (2.03x0.88x0.040 m)."
+      },
+      {
+        "node_id": "part:p14",
+        "kind": "part",
+        "parent_id": "room_1:asm:window",
+        "role": "window_glass",
+        "geometry_ref": "p14",
+        "evidence": "Seated in elevated opening on back wall (1.28x1.28x0.020 m)."
+      },
+      {
+        "node_id": "part:p16",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_frame_jamb",
+        "geometry_ref": "p16",
+        "evidence": "Adjacent to floor-level opening on left wall (2.10x0.26x0.050 m)."
+      },
+      {
+        "node_id": "part:p02",
+        "kind": "part",
+        "parent_id": "room_1:asm:door",
+        "role": "door_handle",
+        "geometry_ref": "p02",
+        "evidence": "Compact hardware on door leaf at h=0.96 m."
+      },
+      {
+        "node_id": "room_1:asm:chair",
+        "kind": "assembly",
+        "parent_id": "room_1",
+        "role": "chair"
+      },
+      {
+        "node_id": "part:p15",
+        "kind": "part",
+        "parent_id": "room_1:asm:chair",
+        "role": "chair",
+        "geometry_ref": "p15",
+        "metrics": {
+          "enclosure_group_id": "g1",
+          "room_semantic_name": "unknown",
+          "missing_information": [
+            "room_name_or_number",
+            "functional_category_metadata"
+          ],
+          "local_bounds_uvh_m": [
+            [
+              0.47,
+              1.37,
+              0.0
+            ],
+            [
+              0.93,
+              1.87,
+              0.9
+            ]
+          ]
+        },
+        "evidence": "Free-standing 3D furniture resting on floor (0.90x0.50x0.46 m)."
+      }
+    ],
+    "edges": [
+      {
+        "source_id": "building_0",
+        "target_id": "story_0",
+        "relation": "contains"
+      },
+      {
+        "source_id": "story_0",
+        "target_id": "room_1",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:floor",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:floor",
+        "target_id": "part:p03",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:wall",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:wall",
+        "target_id": "part:p05",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:wall",
+        "target_id": "part:p06",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:wall",
+        "target_id": "part:p08",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:window",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:window",
+        "target_id": "part:p01",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:door",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p04",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:picture_frame",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:picture_frame",
+        "target_id": "part:p07",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p09",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:picture_frame",
+        "target_id": "part:p10",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p12",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:window",
+        "target_id": "part:p14",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p16",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:door",
+        "target_id": "part:p02",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1",
+        "target_id": "room_1:asm:chair",
+        "relation": "contains"
+      },
+      {
+        "source_id": "room_1:asm:chair",
+        "target_id": "part:p15",
+        "relation": "contains"
+      },
+      {
+        "source_id": "part:p01",
+        "target_id": "part:p08",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p05",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p07",
+        "target_id": "part:p06",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p09",
+        "target_id": "part:p05",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p10",
+        "target_id": "part:p06",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p12",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p14",
+        "target_id": "part:p08",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p16",
+        "target_id": "part:p05",
+        "relation": "embedded_in_opening"
+      },
+      {
+        "source_id": "part:p02",
+        "target_id": "part:p05",
+        "relation": "attached_to"
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p05",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p06",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p08",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p12",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.01
+        }
+      },
+      {
+        "source_id": "part:p15",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p16",
+        "target_id": "part:p03",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.0
+        }
+      },
+      {
+        "source_id": "part:p09",
+        "target_id": "part:p12",
+        "relation": "rests_on",
+        "metrics": {
+          "surface_gap_m": 0.01
+        }
+      },
+      {
+        "source_id": "part:p04",
+        "target_id": "part:p16",
+        "relation": "congruent_to",
+        "metrics": {
+          "shape_relation": "congruent",
+          "aligned_surface_err_m": 1.8667858210611024e-15
+        }
+      }
+    ]
+  }
+}

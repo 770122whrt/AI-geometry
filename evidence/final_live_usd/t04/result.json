@@ -1,0 +1,160 @@
+{
+  "task_id": "t04",
+  "task_number": "Task 04",
+  "title": "房间家具摆放四项合规性审查（只检查不修改）",
+  "model_key": "C",
+  "source_format": "usd",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": false,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "evaluate_constraints",
+    "finish",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "query_slab_contact",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "split_components",
+    "visual_check"
+  ],
+  "tool_call_count": 29,
+  "turns": 20,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 57,
+    "checked_numbers": 77
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 3,
+  "vision_verdicts": [
+    "agree",
+    "disagree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_room_v2.png",
+      "verdicts": [
+        {
+          "claim": "There is a single chair-like furniture object inside the room, standing on the floor near the left wall doorway",
+          "verdict": "agree",
+          "reason": "A single blue square object representing the furniture is visible near the left wall doorway."
+        },
+        {
+          "claim": "The chair lies inside the circular clearance arc drawn at the doorway (the arc is larger than the chair's distance to the door)",
+          "verdict": "disagree",
+          "reason": "The blue furniture object straddles the red dashed clearance arc, with its right portion extending outside the arc."
+        },
+        {
+          "claim": "The chair does not intersect or penetrate any wall slab",
+          "verdict": "agree",
+          "reason": "There is a clear visible gap between the blue furniture object and the grey wall slabs."
+        }
+      ],
+      "usage": {
+        "input_tokens": 561,
+        "output_tokens": 878,
+        "total_tokens": 1439
+      },
+      "latency_ms": 5117.54
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_top.png",
+      "verdicts": [
+        {
+          "claim": "The highlighted chair footprint is fully inside the rectangular floor boundary",
+          "verdict": "agree",
+          "reason": "The small square representing the chair is visually contained within the large gray rectangular area representing the floor, without crossing any walls."
+        },
+        {
+          "claim": "The chair is located close to the left/front corner near the door opening, not in the middle of the room",
+          "verdict": "agree",
+          "reason": "The chair is positioned near the left wall and in the lower half of the room towards the 'OPEN FRONT', clearly away from the center point labeled p03."
+        }
+      ],
+      "usage": {
+        "input_tokens": 626,
+        "output_tokens": 718,
+        "total_tokens": 1344
+      },
+      "latency_ms": 4252.18
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "A single chair is the only furniture piece standing on the room floor",
+          "verdict": "agree",
+          "reason": "There is exactly one chair-like object with legs and a backrest visible on the floor, and no other furniture is present in the scene."
+        },
+        {
+          "claim": "The chair sits near the left wall behind the door opening, close to the doorway",
+          "verdict": "agree",
+          "reason": "The chair is positioned directly adjacent to the doorway opening on the front-left wall."
+        },
+        {
+          "claim": "Walls, window, doorway, and a picture on the right wall are present but no other furniture",
+          "verdict": "agree",
+          "reason": "The image shows the room's walls, a doorway, a window-like feature on the right wall, and the single chair; there are no other furniture items."
+        }
+      ],
+      "usage": {
+        "input_tokens": 643,
+        "output_tokens": 1387,
+        "total_tokens": 2030
+      },
+      "latency_ms": 7312.03
+    }
+  ],
+  "exported_files": [],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 127.883,
+  "finish_summary": "Model C 房间 g1 仅发现 1 件家具（椅子 p15）：数量通过、占地在地板内通过、穿墙通过，但椅子距左墙门洞仅 0.4700 m < 1.000 m，距门规则不通过（只读审查，未改动模型）。",
+  "out_dir": "t04"
+}

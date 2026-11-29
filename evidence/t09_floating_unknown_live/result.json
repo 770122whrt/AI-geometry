@@ -1,0 +1,218 @@
+{
+  "task": "t09",
+  "variant": "floating_unknown",
+  "mode": "agent",
+  "model": "deepseek-chat",
+  "run_id": "t09_floating_unknown_live",
+  "turns": 18,
+  "elapsed_s": 106.772,
+  "identified_count": 15,
+  "unknown_count": 1,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p08",
+      "p06"
+    ],
+    "door_frame_jamb": [
+      "p04",
+      "p16"
+    ],
+    "door_frame_header": [
+      "p09"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "picture_frame": [
+      "p10"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "chair": [
+      "p15"
+    ],
+    "unknown": [
+      "p_float"
+    ]
+  },
+  "identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Largest horizontal thin slab (4.8x4.0x0.12), bottom at h=0, all walls and p15 rest on it [#call_00_kuA65T2b39FKpZ4K9Ogu8776][#call_00_VyMU0nBQsHvAcouX4bfR7137]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "left",
+      "evidence": "Vertical slab 4.0x3.0, rests on floor, has floor-level through-opening hosting door leaf p04 with touches_bottom=True [#call_05_J3iU6vkzIYPr6HliW3bG7311][#call_00_VyMU0nBQsHvAcouX4bfR7137]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "back",
+      "evidence": "Vertical slab 5.2x3.0 touching both side walls, has elevated through-opening hosting window frame p01 (behind_opening=True, touches_bottom=False) [#call_03_Q2cK59ziVh9IRzBBEHZs3981][#call_01_vKFCXw2a5uZAAZeAtFvj2362]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "right",
+      "evidence": "Vertical slab 4.0x3.0, solid (0 through-openings), hosts picture frame p10/canvas p07 with behind_opening=False [#call_01_UH3hiGP14y1CwvJ8c8Hb8630][#call_08_EARtCmaeJ6IgitV2hd9Y5505][#call_06_86ESHuPCVWKQOteh8Nwq7805]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Vertical 2.1x0.26x0.05 jamb, rests on floor (gap=0), hosted on left wall p05 behind floor-level opening (touches_bottom=True) [#call_05_J3iU6vkzIYPr6HliW3bG7311][#call_01_xJ4WFWNnrANRBsM2S07N5129]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Vertical 2.1x0.26x0.05 jamb, rests on floor (gap=0), hosted on left wall p05 behind floor-level opening (touches_bottom=True) [#call_12_LKpeCP1kO6FcmpZVUwpE8098][#call_02_pEUMJxJloNO9naLLwvVd2695]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_frame_header",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Horizontal 0.9x0.26x0.05 header, elevated 2.05m above floor, attached to jamb p04 spanning top of door cutout [#call_07_2EyVHyv6QS7Ziv3Z6dKq8289][#call_00_STTmnJcy5HNq5Rmg4Hmu1494]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Thin 2.03x0.88x0.04 panel, near floor (gap 0.01), attached to jamb p16, filling door cutout of left wall [#call_09_yrtNe6o8tIFbvw4FlJab6213][#call_03_WCAIEKolPObbI2NM5HGD5104]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Small 0.07m cube, 0.965m above floor, gap 0.0003m to door leaf p12 = knob on door leaf [#call_04_qGFR517YYUpXLduwZLD05565][#call_08_EOjOZtu9UUgOf1XT0PG84596]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p01",
+      "source_part_id": "p01",
+      "is_subregion": false,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "1.4x1.4x0.24 frame hosted on back wall p08 behind elevated opening (behind_opening=True, touches_bottom=False) [#call_03_Q2cK59ziVh9IRzBBEHZs3981]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Thin 1.28x1.28x0.02 recessed pane, gap 0 to window frame p01, hosted on back wall p08 elevated opening [#call_10_OtDNGhwdXlvHSZzLNOyr8057][#call_03_Xl3VzxGMsis4AQN41pai8197]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p10",
+      "source_part_id": "p10",
+      "is_subregion": false,
+      "role": "picture_frame",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "1.2x0.9x0.08 surround, gap 0 to canvas p07, surface-mounted on solid right wall p06 with behind_opening=False [#call_08_EARtCmaeJ6IgitV2hd9Y5505][#call_04_xUIkJ12Y6bdC90s5xg4R9826]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_canvas",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "Thin 1.04x0.74x0.025 inner panel at gap 0.015 to right wall p06, nested inside frame p10, no opening behind [#call_06_86ESHuPCVWKQOteh8Nwq7805][#call_04_xUIkJ12Y6bdC90s5xg4R9826]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "evidence": "Compact non-slab 0.9x0.5x0.46, host_slab=None, rests on floor top (gap=0 inside room), no wall attachment [#call_11_aBbO6H8Ea1bidSAJknlF9785][#call_03_c0e7ryrH4v1BIM5NXnYm6103]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p_float",
+      "source_part_id": "p_float",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "evidence": "Thin 0.9x0.7x0.04 panel floating 1.25m above floor, host_slab=None, no wall attachment, no floor support [#call_13_gs8BJ2hq1ZpKf5IS7v5r0432][#call_04_SqBEBeCeQlaXUhtUT2cQ8337]",
+      "missing_info": "missing host wall attachment (host_slab=None) and floor support evidence (gap 1.25m above floor, not resting on anything)"
+    }
+  ],
+  "room_params_summary": {
+    "net_width_m": 4.8,
+    "net_depth_m": 4.0,
+    "wall_height_m": 3.0,
+    "wall_thickness_m": 0.2
+  },
+  "v1_visual_check": "ok",
+  "provenance": {
+    "checked_refs": 52,
+    "checked_numbers": 54
+  },
+  "reference": "t09 (floating_unknown): pure-geometry roles + host walls + room_params ±1mm",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

@@ -1,0 +1,205 @@
+{
+  "task": "t09",
+  "variant": "merged_mesh",
+  "mode": "agent",
+  "model": "deepseek-chat",
+  "run_id": "t09_merged_mesh_live",
+  "turns": 16,
+  "elapsed_s": 89.589,
+  "identified_count": 14,
+  "unknown_count": 0,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p08",
+      "p06"
+    ],
+    "door_frame_jamb": [
+      "p04",
+      "p16"
+    ],
+    "door_frame_header": [
+      "p09"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "window_frame": [
+      "p_merged#r0"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "picture_frame": [
+      "p_merged#r1"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Largest horizontal thin slab (is_thin_slab, 4.8x4.0x0.12, area 40.512 m2) at elev [0.000,0.120]; all three walls rest on it (a_on_b=True). Top face h=0 defines footprint.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "left",
+      "evidence": "Vertical slab 4.0x0.2x3.0 at u=0 side; hosts floor-level through-opening (#call_02 SchRGg) with door jambs p04/p16 (touches_bottom=True). Left wall holds door per room definition.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "back",
+      "evidence": "Slab 5.2x3.0x0.2 touching both p05 and p06 (gap 0.0), spans full room width; has elevated through-opening hosting window frame p_merged#r0 and glass p14. Back wall holds window.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "right",
+      "evidence": "Slab 4.0x3.0x0.2 parallel to p05 across 4.8 m width; 0 through-openings (solid); hosts picture frame p_merged#r1 and canvas p07. Right wall holds picture.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Vertical 2.1x0.26x0.05 post attached to left wall p05 (gap 0.0) at floor-level opening (behind_opening=True, touches_bottom=True); one of two jambs spaced 0.9 m from p16.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Vertical 2.1x0.26x0.05 post attached to left wall p05 (gap 0.0) at floor-level opening; other jamb, 0.9 m from p04.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_frame_header",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Horizontal 0.9x0.26x0.05 bar at elev [2.17,2.22] spanning the 0.9 m door gap, touching jamb p16 (gap 0.0) and p04.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "2.03x0.88x0.04 panel attached to jamb p16 (gap 0.0088 m) within the floor-level door opening on left wall; spans door height.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "0.07x0.07x0.07 knob attached to door leaf p12 (gap 0.0003 m) at elev [1.085,1.155]; small hardware on leaf.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p_merged#r0",
+      "source_part_id": "p_merged",
+      "is_subregion": true,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Hollow 1.4x1.4 surround (1.4x1.4x0.24) attached to back wall p08 (gap 0.0) behind elevated through-opening (behind_opening=True, touches_bottom=False); surrounds glass p14.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Thin 1.28x1.28x0.02 recessed pane at elev [1.080,2.360] behind elevated opening (behind_opening=True, touches_bottom=False), touching frame p_merged#r0 (gap 0.0).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p_merged#r1",
+      "source_part_id": "p_merged",
+      "is_subregion": true,
+      "role": "picture_frame",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "Hollow 1.2x0.9 surround (1.2x0.9x0.08) surface-mounted on solid right wall p06 (gap 0.0, behind_opening=False); surrounds canvas p07.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_canvas",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "Thin 1.04x0.74x0.025 backing panel at elev [1.400,2.140], touching frame p_merged#r1 (gap 0.0), attached to solid right wall p06 (gap 0.015 m, no opening behind).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "evidence": "Compact freestanding non-slab object (0.9x0.5x0.46) resting on floor p03 (a_on_b=True, gap 0.0), host_slab=None; gaps to walls p05=0.47, p06=3.87, p08=2.13 m — no wall attachment.",
+      "missing_info": null
+    }
+  ],
+  "room_params_summary": {
+    "net_width_m": 4.8,
+    "net_depth_m": 4.0,
+    "wall_height_m": 3.0,
+    "wall_thickness_m": 0.2
+  },
+  "v1_visual_check": "ok",
+  "provenance": {
+    "checked_refs": 48,
+    "checked_numbers": 66
+  },
+  "reference": "t09 (merged_mesh): pure-geometry roles + host walls + room_params ±1mm",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

@@ -1,0 +1,105 @@
+{
+  "case_id": "ood_workcell",
+  "mode": "unified_live",
+  "engine_code_lines_modified": 0,
+  "unified_tool_count": 21,
+  "tools_invoked": [
+    "annotate_part",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "solve_rigid_registration",
+    "split_components",
+    "sweep_collision",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 40,
+  "turns": 35,
+  "finished": true,
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 104,
+    "checked_numbers": 260
+  },
+  "vision_check_count": 2,
+  "exported_files": [
+    {
+      "branch_id": "dock",
+      "filename": "workcell_docked.glb",
+      "glb_path": "workcell_docked.glb",
+      "part_ids": [
+        "p01",
+        "p02"
+      ],
+      "expected_volume_m3": 3.696358,
+      "expected_area_m2": 30.68452,
+      "volume_diff_m3": 1.87e-07,
+      "area_diff_m2": 1.15e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "workcell_docked.glb",
+        "vertex_count": 152,
+        "face_count": 296,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 3.696358,
+        "surface_area_m2": 30.68452,
+        "h_min_m": 0.0,
+        "h_max_m": 1.08,
+        "height_span_m": 1.08,
+        "extents_obb_m": [
+          2.96,
+          2.56,
+          1.08
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "passed": true,
+  "elapsed_s": 215.079,
+  "finish_summary": "p03 为不良品（pin_1 0.210×0.210 m 超出全部槽最大值 0.168×0.168 m），p01 为合格品，经 127.5° 偏航 + 1.012423 m 水平平移高空对准后竖直扫掠 0.62 m 零穿插压入，6 销最小径向间隙 0.004 m，workcell_docked.glb 水密导出通过。"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "t09",
+  "variant": "standard",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t09_standard_b2",
+  "turns": 0,
+  "elapsed_s": 0.589,
+  "identified_count": 14,
+  "unknown_count": 0,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p06",
+      "p08"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "door_frame": [
+      "p04",
+      "p09",
+      "p16"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "picture_frame": [
+      "p10"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "reference": "t09 (standard)",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

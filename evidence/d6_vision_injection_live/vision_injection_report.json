@@ -1,0 +1,232 @@
+{
+  "total_cases": 12,
+  "evaluated_cases": 12,
+  "skipped_count": 0,
+  "true_positives": 5,
+  "false_negatives": 1,
+  "false_positives": 0,
+  "true_negatives": 6,
+  "detection_rate": 0.8333333333333334,
+  "false_positive_rate": 0.0,
+  "by_category": {
+    "u_axis_mirror": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "tn": 2,
+      "skipped": 0,
+      "detection_rate": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "swapped_labels": {
+      "tp": 2,
+      "fn": 0,
+      "fp": 0,
+      "tn": 2,
+      "skipped": 0,
+      "detection_rate": 1.0,
+      "false_positive_rate": 0.0
+    },
+    "reversed_arrow": {
+      "tp": 1,
+      "fn": 1,
+      "fp": 0,
+      "tn": 2,
+      "skipped": 0,
+      "detection_rate": 0.5,
+      "false_positive_rate": 0.0
+    }
+  },
+  "results": [
+    {
+      "case_id": "u_axis_mirror_err_01",
+      "category": "u_axis_mirror",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": true,
+      "verdicts": [
+        {
+          "claim": "The +u axis arrow points right from the left door wall toward the right wall.",
+          "verdict": "disagree",
+          "reason": "The +u axis arrow (red, labeled +U) originates near the left wall and points leftward/outward, not toward the right wall."
+        }
+      ]
+    },
+    {
+      "case_id": "u_axis_mirror_err_02",
+      "category": "u_axis_mirror",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": true,
+      "verdicts": [
+        {
+          "claim": "In the top-down view, +u points toward the right wall and +v points toward back wall.",
+          "verdict": "disagree",
+          "reason": "The +u arrow points to the left, and the +v arrow points toward the front/bottom of the view, not to the right and back respectively."
+        }
+      ]
+    },
+    {
+      "case_id": "u_axis_mirror_clean_01",
+      "category": "u_axis_mirror",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "The +u axis arrow points right from the left door wall toward the right wall.",
+          "verdict": "agree",
+          "reason": "The red +u arrow originates near the left wall and extends horizontally toward the right wall."
+        }
+      ]
+    },
+    {
+      "case_id": "u_axis_mirror_clean_02",
+      "category": "u_axis_mirror",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "In the top-down view, +u points toward the right wall and +v points toward back wall.",
+          "verdict": "agree",
+          "reason": "The red +u arrow points horizontally to the right toward the right wall, and the green +v arrow points vertically toward the top/back wall."
+        }
+      ]
+    },
+    {
+      "case_id": "swapped_labels_err_01",
+      "category": "swapped_labels",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": true,
+      "verdicts": [
+        {
+          "claim": "Part p01 (window frame) is mounted on the right wall.",
+          "verdict": "disagree",
+          "reason": "The p01 label appears on the back wall, not the right wall; the right wall contains labels p10, p07, p06."
+        },
+        {
+          "claim": "Part p10 (picture frame) is mounted in the back wall opening.",
+          "verdict": "disagree",
+          "reason": "The p10 label is on the right wall, while the back wall opening is labeled p01/p14/p08."
+        }
+      ]
+    },
+    {
+      "case_id": "swapped_labels_err_02",
+      "category": "swapped_labels",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": true,
+      "verdicts": [
+        {
+          "claim": "In top view, part p01 lies along the right wall and p10 on the back wall.",
+          "verdict": "disagree",
+          "reason": "In the image, p01 is located along the top (back) wall, while p10 is located along the right wall, which is the opposite of the claim."
+        }
+      ]
+    },
+    {
+      "case_id": "swapped_labels_clean_01",
+      "category": "swapped_labels",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "Part p01 (window frame) is mounted in the back wall opening.",
+          "verdict": "agree",
+          "reason": "The p01 label appears on the recessed rectangular element centered in the back wall."
+        },
+        {
+          "claim": "Part p10 (picture frame) is mounted on the right wall.",
+          "verdict": "agree",
+          "reason": "The p10 label is located on the framed object on the right wall."
+        }
+      ]
+    },
+    {
+      "case_id": "swapped_labels_clean_02",
+      "category": "swapped_labels",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "In top view, part p01 lies along the back wall and p10 on the right wall.",
+          "verdict": "agree",
+          "reason": "p01 is labeled at the top (back) edge of the view, and p10 is labeled along the right-side wall, matching the claim."
+        }
+      ]
+    },
+    {
+      "case_id": "reversed_arrow_err_01",
+      "category": "reversed_arrow",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": true,
+      "verdicts": [
+        {
+          "claim": "The displacement direction arrow points right (+u, away from the left door wall).",
+          "verdict": "disagree",
+          "reason": "The labeled displacement arrow '0.60 m' at point p15 points left (toward the left door wall), not right; the +u rightward arrow is only the axis indicator at the bottom."
+        }
+      ]
+    },
+    {
+      "case_id": "reversed_arrow_err_02",
+      "category": "reversed_arrow",
+      "injected_error": true,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "The repair displacement arrow points right (+u) from chair toward room interior.",
+          "verdict": "agree",
+          "reason": "The blue repair arrow starts at the chair's blue square and extends rightward toward the green 'repaired' square in the room interior, consistent with the +u direction."
+        }
+      ]
+    },
+    {
+      "case_id": "reversed_arrow_clean_01",
+      "category": "reversed_arrow",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "The displacement direction arrow points right (+u, away from the left door wall).",
+          "verdict": "agree",
+          "reason": "A blue horizontal arrow labeled '+0.60 m' points to the right, from the left blue box toward the green 'repaired' box, consistent with the +u direction axis shown at bottom."
+        }
+      ]
+    },
+    {
+      "case_id": "reversed_arrow_clean_02",
+      "category": "reversed_arrow",
+      "injected_error": false,
+      "status": "ok",
+      "reason": "",
+      "detected_disagreement": false,
+      "verdicts": [
+        {
+          "claim": "The repair displacement arrow points right (+u) from chair toward room interior.",
+          "verdict": "agree",
+          "reason": "The blue repair arrow originates at the chair and points horizontally to the right, consistent with the +u axis shown along the bottom."
+        }
+      ]
+    }
+  ]
+}

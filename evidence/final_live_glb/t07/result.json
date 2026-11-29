@@ -1,0 +1,284 @@
+{
+  "task_id": "t07",
+  "task_number": "Task 07",
+  "title": "正方体顶面拉高 0.5 m、球底 0.5 m 水平切平封口与独立子进程 GLB 验收",
+  "model_key": "A",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": false,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "edit_geometry",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "render_view",
+    "slice_section",
+    "visual_check"
+  ],
+  "tool_call_count": 20,
+  "turns": 18,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 59,
+    "checked_numbers": 96
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 3,
+  "vision_verdicts": [
+    "disagree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/b1_iso.png",
+      "verdicts": [
+        {
+          "claim": "左側的長方體比右側的球體更高",
+          "verdict": "disagree",
+          "reason": "圖中球體在左、長方體在右；且長方體明顯比球體高，因此左右位置描述相反。"
+        },
+        {
+          "claim": "長方體的高度大於其底面邊長",
+          "verdict": "agree",
+          "reason": "視覺上長方體的垂直高度明顯大於其底面可見邊長。"
+        },
+        {
+          "claim": "兩個物體都呈現封閉實體，無明顯破洞",
+          "verdict": "agree",
+          "reason": "長方體與球體外觀皆為完整封閉實體，未見破洞或缺口。"
+        }
+      ],
+      "usage": {
+        "input_tokens": 635,
+        "output_tokens": 1788,
+        "total_tokens": 2423
+      },
+      "latency_ms": 11293.81
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/b2_iso.png",
+      "verdicts": [
+        {
+          "claim": "球體底部被水平切平，形成一個圓形平面",
+          "verdict": "agree",
+          "reason": "影像中球體底部呈現水平平整的切面，於等角視圖下形成橢圓形輪廓，符合圓形平面。"
+        },
+        {
+          "claim": "圓形切口朝下且平滑封閉，無破洞",
+          "verdict": "agree",
+          "reason": "底部切面朝下不可見，邊緣平滑連續且封閉，未見破洞或缺口。"
+        }
+      ],
+      "usage": {
+        "input_tokens": 620,
+        "output_tokens": 403,
+        "total_tokens": 1023
+      },
+      "latency_ms": 3175.12
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/b2_side.png",
+      "verdicts": [
+        {
+          "claim": "球體的下部被切除，保留上半部分",
+          "verdict": "agree",
+          "reason": "影像中的球體呈現為圓頂狀，底部為平面，顯示下半部已被切除。"
+        },
+        {
+          "claim": "切口為水平面且低於球體最大寬度處",
+          "verdict": "agree",
+          "reason": "底部切口在側視圖中呈水平直線，且位置低於球體最寬處。"
+        }
+      ],
+      "usage": {
+        "input_tokens": 617,
+        "output_tokens": 519,
+        "total_tokens": 1136
+      },
+      "latency_ms": 3605.37
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "b1",
+      "filename": "t07_box_raised.glb",
+      "glb_path": "t07_box_raised.glb",
+      "part_ids": [
+        "p11"
+      ],
+      "expected_volume_m3": 18.75,
+      "expected_area_m2": 42.5,
+      "volume_diff_m3": 0.0,
+      "area_diff_m2": 0.0,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "t07_box_raised.glb",
+        "vertex_count": 8,
+        "face_count": 12,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 18.75,
+        "surface_area_m2": 42.5,
+        "h_min_m": 0.0,
+        "h_max_m": 3.0,
+        "height_span_m": 3.0,
+        "extents_obb_m": [
+          3.0,
+          2.5,
+          2.5
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    },
+    {
+      "branch_id": "b2",
+      "filename": "t07_sphere_cut.glb",
+      "glb_path": "t07_sphere_cut.glb",
+      "part_ids": [
+        "p17"
+      ],
+      "expected_volume_m3": 3.530974,
+      "expected_area_m2": 11.774676,
+      "volume_diff_m3": 3.12e-07,
+      "area_diff_m2": 2.4e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "t07_sphere_cut.glb",
+        "vertex_count": 5565,
+        "face_count": 11126,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 3.530974,
+        "surface_area_m2": 11.774676,
+        "h_min_m": 0.5,
+        "h_max_m": 2.0,
+        "height_span_m": 1.5,
+        "extents_obb_m": [
+          1.999684,
+          1.999391,
+          1.595426
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": null,
+  "passed": true,
+  "elapsed_s": 138.63,
+  "finish_summary": "分支1将正方体(p11)顶面抬高0.5m得2.5×2.5×3.0m长方体(vol 15.625→18.750, area 37.5→42.5)；分支2将球(p17,R=1)沿h=0.5m切平保上(vol 4.185→3.531, cap area 2.3536)，与解析球冠公式吻合；两GLB独立重读均水密、边界/非流形/重复面=0、体积偏差0。",
+  "out_dir": "t07"
+}

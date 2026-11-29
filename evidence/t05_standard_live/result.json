@@ -1,0 +1,38 @@
+{
+  "task": "t05",
+  "variant": "standard",
+  "mode": "agent",
+  "model": "deepseek-chat",
+  "run_id": "t05_standard_live",
+  "turns": 12,
+  "repair_attempts": 1,
+  "elapsed_s": 52.421,
+  "threshold_m": 1.0,
+  "best_initial_position": "pos2",
+  "branch_checks": {
+    "pos1": {
+      "all_pass": false,
+      "door_distance_m": 0.47
+    },
+    "pos2": {
+      "all_pass": true,
+      "door_distance_m": 1.37
+    },
+    "pos3": {
+      "all_pass": true,
+      "door_distance_m": 1.196202
+    },
+    "pos1_repair": {
+      "all_pass": true,
+      "door_distance_m": 1.07
+    }
+  },
+  "v2_visual_check": "ok",
+  "provenance": {
+    "checked_refs": 23,
+    "checked_numbers": 29
+  },
+  "reference": "t05 (standard, thr=1.00m): repairs pass",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

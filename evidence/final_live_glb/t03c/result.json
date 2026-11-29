@@ -1,0 +1,204 @@
+{
+  "task_id": "t03c",
+  "task_number": "Task 03 (Model C)",
+  "title": "房间净尺寸、门窗开口宽高及扣除椅子占地后的剩余地板面积",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "evaluate_constraints",
+    "export_verify_glb",
+    "finish",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "render_view",
+    "slice_section",
+    "visual_check"
+  ],
+  "tool_call_count": 22,
+  "turns": 17,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 67,
+    "checked_numbers": 115
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_top.png",
+      "verdicts": [
+        {
+          "claim": "The floor is a rectangular slab whose width (left-right) exceeds its depth (front-back).",
+          "verdict": "agree",
+          "reason": "The floor slab is a large rectangle that visibly spans further left-to-right than front-to-back."
+        },
+        {
+          "claim": "The chair (highlighted) sits in one corner region near the left wall and is much smaller than the room footprint.",
+          "verdict": "agree",
+          "reason": "The highlighted chair (p15) is a small square positioned along the left wall in the room's left region, and it is tiny compared to the floor area."
+        },
+        {
+          "claim": "There is one door opening in the left wall and one window opening in the back wall.",
+          "verdict": "agree",
+          "reason": "The left wall shows a single clustered opening (p04/p05/p09) and the back wall shows a single clustered opening (p01/p08/p14), with the front marked as open and no other openings visible on those walls."
+        }
+      ],
+      "usage": {
+        "input_tokens": 653,
+        "output_tokens": 3925,
+        "total_tokens": 4578
+      },
+      "latency_ms": 21590.21
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "Three walls enclose the floor: left, back, and right, with the front side open.",
+          "verdict": "agree",
+          "reason": "The render shows three wall planes around the floor with an open side facing the viewer."
+        },
+        {
+          "claim": "A window opening is visible in the back wall above the floor level.",
+          "verdict": "agree",
+          "reason": "A rectangular window opening is clearly visible in the rear wall above the floor."
+        },
+        {
+          "claim": "A chair stands on the floor near the left wall.",
+          "verdict": "agree",
+          "reason": "A chair-like object is visible on the floor close to the left wall."
+        }
+      ],
+      "usage": {
+        "input_tokens": 637,
+        "output_tokens": 15429,
+        "total_tokens": 16066
+      },
+      "latency_ms": 84205.61
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "main",
+      "filename": "model_c_room.glb",
+      "glb_path": "model_c_room.glb",
+      "part_ids": [
+        "p03",
+        "p05",
+        "p06",
+        "p08",
+        "p15"
+      ],
+      "expected_volume_m3": 9.437164,
+      "expected_area_m2": 123.735108,
+      "volume_diff_m3": 3.4e-07,
+      "area_diff_m2": 4.7e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "model_c_room.glb",
+        "vertex_count": 136,
+        "face_count": 260,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.437164,
+        "surface_area_m2": 123.735108,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.200001,
+          4.2,
+          3.12
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 238.766,
+  "finish_summary": "Model C 房间净宽 4.800 m × 净深 4.000 m × 墙高 3.000 m，墙厚 0.200 m；门洞 1.000×2.100 m、窗洞 1.400×1.400 m（窗台 0.900 m）；地板顶面积 19.200 m²，椅子投影占地 0.230 m²，剩余 18.970 m²。",
+  "out_dir": "t03c"
+}

@@ -1,0 +1,47 @@
+{
+  "task": "t09",
+  "variant": "merged_mesh",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t09_merged_mesh_b2",
+  "turns": 0,
+  "elapsed_s": 0.649,
+  "identified_count": 13,
+  "unknown_count": 0,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p06",
+      "p08"
+    ],
+    "window_frame": [
+      "p_merged"
+    ],
+    "door_frame": [
+      "p04",
+      "p09",
+      "p16"
+    ],
+    "picture_canvas": [
+      "p07"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "reference": "t09 (merged_mesh)",
+  "passed_acceptance": false,
+  "failure_reason": "b2_no_region_splitting_for_merged_mesh"
+}

@@ -1,0 +1,11 @@
+{
+  "reference_door_distance_m": 0.47,
+  "b0_anonymous_lookup": {
+    "value_m": null,
+    "status": "CRASH: KeyError('C040') under anonymous deserialization"
+  },
+  "b0_world_axis_under_33deg_yaw_m": 4.7229,
+  "ours_original_m": 0.47,
+  "ours_33deg_yaw_translated_m": 0.47,
+  "ours_z_up_converted_m": 0.47
+}

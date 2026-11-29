@@ -1,0 +1,131 @@
+{
+  "task_id": "t02a",
+  "task_number": "Task 02 (Model A)",
+  "title": "球与正方体 5 个独立位置的包含/相交/分离关系与体积验证",
+  "model_key": "A",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": false,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 24,
+  "turns": 15,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 77,
+    "checked_numbers": 110
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/d075_iso.png",
+      "verdicts": [
+        {
+          "claim": "The sphere partially penetrates one face of the cube, with part of the sphere outside the cube",
+          "verdict": "agree",
+          "reason": "The sphere bulges through a cube face, and its rounded surface is visible beyond that face."
+        },
+        {
+          "claim": "The sphere and cube intersect rather than being fully separate or fully contained",
+          "verdict": "agree",
+          "reason": "The sphere is not fully inside the cube; it clearly crosses a cube face."
+        },
+        {
+          "claim": "The sphere geometry is visibly a rounded ball shape",
+          "verdict": "agree",
+          "reason": "The object has a smooth, curved spherical silhouette and shaded rounded surface."
+        }
+      ],
+      "usage": {
+        "input_tokens": 636,
+        "output_tokens": 1184,
+        "total_tokens": 1820
+      },
+      "latency_ms": 8121.87
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/d225_iso.png",
+      "verdicts": [
+        {
+          "claim": "The sphere touches the cube face from outside at a single contact point",
+          "verdict": "agree",
+          "reason": "The sphere is shown adjacent to the cube and appears to meet it at one localized tangent point near the upper-right face, with no visible penetration."
+        },
+        {
+          "claim": "The sphere lies entirely outside the cube with only tangent contact",
+          "verdict": "agree",
+          "reason": "The visible sphere remains outside the cube volume, and the surfaces appear to meet only tangentially."
+        },
+        {
+          "claim": "The sphere geometry is visibly a rounded ball shape",
+          "verdict": "agree",
+          "reason": "The object has a clear smooth spherical silhouette and shaded rounded surface."
+        }
+      ],
+      "usage": {
+        "input_tokens": 628,
+        "output_tokens": 3752,
+        "total_tokens": 4380
+      },
+      "latency_ms": 24761.14
+    }
+  ],
+  "exported_files": [],
+  "spatial_map_exported": null,
+  "passed": true,
+  "elapsed_s": 144.81,
+  "finish_summary": "球与正方体在 5 个球心距离位置的关系全部由 measure_relation 测得并视觉核对：0/0.25/0.75/2.25/2.75 m 分别对应严格内部、内切、部分相交、外切、分离。",
+  "out_dir": "t02a"
+}

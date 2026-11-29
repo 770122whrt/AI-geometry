@@ -1,0 +1,124 @@
+{
+  "task_id": "t02c",
+  "task_number": "Task 02 (Model C)",
+  "title": "房间中椅子与地板、门扇、墙体的面接触与实体重叠拓扑判定",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "finish",
+    "inspect_part",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "visual_check"
+  ],
+  "tool_call_count": 14,
+  "turns": 7,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 42,
+    "checked_numbers": 70
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "The chair (highlighted) rests on the floor slab",
+          "verdict": "agree",
+          "reason": "The chair legs visibly meet the floor surface."
+        },
+        {
+          "claim": "The chair is free-standing and not touching any vertical wall",
+          "verdict": "agree",
+          "reason": "The chair stands independently with clear separation from the surrounding walls."
+        },
+        {
+          "claim": "There is a visible gap between the chair and the door leaf",
+          "verdict": "agree",
+          "reason": "The chair appears positioned in front of the door leaf with visible spacing rather than being flush against it."
+        }
+      ],
+      "usage": {
+        "input_tokens": 629,
+        "output_tokens": 2087,
+        "total_tokens": 2716
+      },
+      "latency_ms": 13875.03
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_top.png",
+      "verdicts": [
+        {
+          "claim": "The chair footprint lies well inside the room floor boundary and does not touch any wall",
+          "verdict": "agree",
+          "reason": "The chair (p15) is a small square located in the interior of the large gray floor area, with a visible gap from the left wall and all other boundaries."
+        },
+        {
+          "claim": "The chair is positioned away from the door leaf opening region",
+          "verdict": "agree",
+          "reason": "The open front is at the bottom edge of the room, while the chair sits in the mid-left interior, clearly distant from the front opening and the diagonal line (p12) near the lower-left."
+        }
+      ],
+      "usage": {
+        "input_tokens": 619,
+        "output_tokens": 391,
+        "total_tokens": 1010
+      },
+      "latency_ms": 2659.66
+    }
+  ],
+  "exported_files": [],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 50.181,
+  "finish_summary": "模型 C：椅子 (p15) 仅与地板 (p03) 存在真实面接触；与左墙、后墙、右墙、门扇 (p12) 全部为分离（无面接触、无实体重叠）。",
+  "out_dir": "t02c"
+}

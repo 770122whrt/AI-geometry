@@ -1,0 +1,74 @@
+@import "tailwindcss";
+@import "katex/dist/katex.min.css";
+
+@layer base {
+  :root {
+    --thu-purple: #7030A0;
+    --thu-indigo: #513F9D;
+    --thu-blue: #225CAF;
+    --thu-navy: #161F62;
+    --thu-crimson: #DC2626;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    /* Strictly unified presentation font stack across all text and numbers */
+    font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.slide-canvas-grid {
+  background: linear-gradient(180deg, #F8F9FC 0%, #EFF2F9 100%);
+}
+
+.ref4-header-gradient {
+  background: linear-gradient(92deg, #7030A0 0%, #513F9D 48%, #225CAF 100%);
+}
+
+.ref4-footer-gradient {
+  background: linear-gradient(90deg, #7030A0 0%, #513F9D 38%, #225CAF 74%, #161F62 100%);
+}
+
+@layer components {
+  .ref4-card {
+    background: #FFFFFF;
+    border: 1.5px solid rgba(81, 63, 157, 0.14);
+    box-shadow:
+      0 14px 34px -12px rgba(22, 31, 98, 0.09),
+      0 3px 8px -2px rgba(112, 48, 160, 0.05);
+    border-radius: 20px;
+  }
+
+  .ref4-card-header {
+    background: linear-gradient(90deg, #513F9D 0%, #3B4FA8 65%, #225CAF 100%);
+    color: #FFFFFF;
+  }
+
+  .studio-3d-stage {
+    background: radial-gradient(110% 95% at 50% 25%, #FFFFFF 0%, #EEF2F9 65%, #E2E8F4 100%);
+    border: 1.5px solid rgba(81, 63, 157, 0.18);
+    box-shadow: inset 0 1px 0 #FFFFFF, 0 14px 32px -12px rgba(22, 31, 98, 0.12);
+    border-radius: 20px;
+  }
+}
+
+.thin-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.thin-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.thin-scroll::-webkit-scrollbar-thumb {
+  background: rgba(81, 63, 157, 0.25);
+  border-radius: 999px;
+}

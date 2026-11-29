@@ -1,0 +1,295 @@
+{
+  "task_id": "t01",
+  "task_number": "Task 01",
+  "title": "判断椅子与门、窗、画框的位置关系（含整房 90° 旋转不变性）",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "split_components",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 36,
+  "turns": 23,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 80,
+    "checked_numbers": 147
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "A door leaf slab stands near the left wall of the room, tilted into the room interior rather than flush with the wall",
+          "verdict": "agree",
+          "reason": "A flat door-like panel is visible at the left-wall opening, angled inward rather than lying flush."
+        },
+        {
+          "claim": "A chair-like seat object sits close to that door leaf on the interior side",
+          "verdict": "agree",
+          "reason": "A chair-shaped object with a seat, back, and legs is visible immediately beside the door panel inside the opening."
+        },
+        {
+          "claim": "A framed window opening is visible in the back wall and a framed picture is mounted on the right wall",
+          "verdict": "agree",
+          "reason": "A light-framed opening appears in the back/left wall, and a dark rectangular framed object is mounted on the right wall."
+        }
+      ],
+      "usage": {
+        "input_tokens": 654,
+        "output_tokens": 4200,
+        "total_tokens": 4854
+      },
+      "latency_ms": 23888.36
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/rot90_iso.png",
+      "verdicts": [
+        {
+          "claim": "The room layout in this rotated copy looks like the same room rotated: a door leaf slab with a chair beside it, a window opening, and a picture frame are all still present",
+          "verdict": "agree",
+          "reason": "The image shows a room enclosure with a doorway/door leaf area on the right, a window-like opening on the left wall, and a framed rectangular object on the rear wall."
+        },
+        {
+          "claim": "The room walls and floor keep the same overall rectangular footprint shape",
+          "verdict": "agree",
+          "reason": "The visible walls meet at right angles and define an overall rectangular room footprint."
+        },
+        {
+          "claim": "No detached parts are floating far away from the room enclosure",
+          "verdict": "agree",
+          "reason": "All labeled parts and visible geometry appear attached to or within the room enclosure; nothing is floating far away."
+        }
+      ],
+      "usage": {
+        "input_tokens": 654,
+        "output_tokens": 762,
+        "total_tokens": 1416
+      },
+      "latency_ms": 4829.76
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "rot90",
+      "filename": "room_rot90.glb",
+      "glb_path": "room_rot90.glb",
+      "part_ids": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p12",
+        "p14",
+        "p15",
+        "p16"
+      ],
+      "expected_volume_m3": 9.729118,
+      "expected_area_m2": 140.260883,
+      "volume_diff_m3": 4.1e-08,
+      "area_diff_m2": 2.514e-06,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "room_rot90.glb",
+        "vertex_count": 482,
+        "face_count": 924,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.729118,
+        "surface_area_m2": 140.26088,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.40741,
+          4.480196,
+          3.604346
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    },
+    {
+      "branch_id": "main",
+      "filename": "room_main.glb",
+      "glb_path": "room_main.glb",
+      "part_ids": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p12",
+        "p14",
+        "p15",
+        "p16"
+      ],
+      "expected_volume_m3": 9.729118,
+      "expected_area_m2": 140.260883,
+      "volume_diff_m3": 4.1e-08,
+      "area_diff_m2": 4.86e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "room_main.glb",
+        "vertex_count": 482,
+        "face_count": 924,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 9.729118,
+        "surface_area_m2": 140.260883,
+        "h_min_m": -0.12,
+        "h_max_m": 3.0,
+        "height_span_m": 3.12,
+        "extents_obb_m": [
+          5.319897,
+          4.358926,
+          3.383982
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 107.129,
+  "finish_summary": "椅子在门洞中心投影右侧 0.7000 m、后方 0.6700 m；到门扇/窗框/画框最短距离 0.469970/2.276666/3.848805 m；门扇与墙面较小夹角 65.0°；房间组 g1 绕局部原点竖轴旋转 90° 后世界水平坐标改变但相对位置、最短距离与夹角全部不变（体积 9.729118 m³ 一致）。",
+  "out_dir": "t01"
+}

@@ -1,0 +1,35 @@
+{
+  "task": "t05",
+  "variant": "standard",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t05_standard_b2",
+  "turns": 0,
+  "repair_attempts": 1,
+  "elapsed_s": 0.649,
+  "threshold_m": 1.0,
+  "best_initial_position": "pos2",
+  "branch_checks": {
+    "pos1": {
+      "all_pass": false,
+      "door_distance_m": 0.47
+    },
+    "pos1_fix": {
+      "all_pass": true,
+      "door_distance_m": 1.12,
+      "du_m": 0.65,
+      "dv_m": 0.0
+    },
+    "pos2": {
+      "all_pass": true,
+      "door_distance_m": 1.37
+    },
+    "pos3": {
+      "all_pass": true,
+      "door_distance_m": 1.196202
+    }
+  },
+  "reference": "t05 (standard, thr=1.00m): repairs pass",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

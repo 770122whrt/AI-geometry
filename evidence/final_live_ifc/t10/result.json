@@ -1,0 +1,310 @@
+{
+  "task_id": "t10",
+  "task_number": "Task 10",
+  "title": "火箭与发射台非对称三插脚多项式配准、两阶段无碰撞对接与双 GLB 验收",
+  "model_key": "B",
+  "source_format": "ifc",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": false,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "annotate_part",
+    "build_scene_graph",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "query_slab_contact",
+    "render_view",
+    "slice_section",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 29,
+  "turns": 23,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 92,
+    "checked_numbers": 163
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 4,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "unsure",
+    "disagree",
+    "disagree",
+    "disagree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/dock_side.png",
+      "verdicts": [
+        {
+          "claim": "The rocket body sits directly on top of the launchpad block, with its lower bearing plane flush against the launchpad top surface and no visible gap or tilt.",
+          "verdict": "agree",
+          "reason": "The rocket's lower central section meets the launchpad top surface cleanly, with no visible gap or tilt."
+        },
+        {
+          "claim": "The rocket's vertical axis is upright and aligned with the launchpad, and the rocket does not sink into the launchpad block.",
+          "verdict": "agree",
+          "reason": "The rocket appears vertically centered over the launchpad and rests on its top surface without visibly penetrating it."
+        }
+      ],
+      "usage": {
+        "input_tokens": 648,
+        "output_tokens": 710,
+        "total_tokens": 1358
+      },
+      "latency_ms": 4996.54
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/dock_slice.png",
+      "verdicts": [
+        {
+          "claim": "At this mid-socket height the horizontal section shows exactly three separate small pin cross-sections, each located inside one of the three openings in the launchpad plate.",
+          "verdict": "unsure",
+          "reason": "Three isolated small cross-sections are visible, but no launchpad plate openings or surrounding boundary are shown to confirm they sit inside openings."
+        },
+        {
+          "claim": "Each pin cross-section is smaller than its surrounding opening, leaving a visible clearance gap around each pin.",
+          "verdict": "disagree",
+          "reason": "No surrounding opening outline or visible clearance gap around the cross-sections is present in the image."
+        }
+      ],
+      "usage": {
+        "input_tokens": 643,
+        "output_tokens": 2157,
+        "total_tokens": 2800
+      },
+      "latency_ms": 13147.28
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/dock_slice_2.png",
+      "verdicts": [
+        {
+          "claim": "The horizontal section shows a large plate outline containing three openings, and exactly three small pin cross-sections lie inside those openings.",
+          "verdict": "disagree",
+          "reason": "The image shows three isolated grey shapes, with no large plate outline or openings containing pins visible."
+        },
+        {
+          "claim": "The pin cross-sections are visibly smaller than the openings that surround them, so a clearance gap exists around each pin.",
+          "verdict": "disagree",
+          "reason": "No surrounding openings or clearance gaps are visible; the shapes appear isolated rather than nested within openings."
+        }
+      ],
+      "usage": {
+        "input_tokens": 639,
+        "output_tokens": 376,
+        "total_tokens": 1015
+      },
+      "latency_ms": 2902.89
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/dock_iso.png",
+      "verdicts": [
+        {
+          "claim": "The rocket stands upright on the launchpad, its bottom bearing surface flush on the launchpad top face without tilt.",
+          "verdict": "agree",
+          "reason": "The rocket is visually vertical and its base ring rests level on the launchpad's top surface with no apparent tilt."
+        },
+        {
+          "claim": "The rocket does not visibly penetrate into the launchpad block.",
+          "verdict": "agree",
+          "reason": "The rocket's bottom sits at the launchpad top face, and no part of the rocket is visibly sunk into the block."
+        }
+      ],
+      "usage": {
+        "input_tokens": 625,
+        "output_tokens": 267,
+        "total_tokens": 892
+      },
+      "latency_ms": 2210.87
+    }
+  ],
+  "exported_files": [
+    {
+      "branch_id": "dock",
+      "filename": "rocket_docked.glb",
+      "glb_path": "rocket_docked.glb",
+      "part_ids": [
+        "p13"
+      ],
+      "expected_volume_m3": 5.79434,
+      "expected_area_m2": 21.185135,
+      "volume_diff_m3": 1.52e-07,
+      "area_diff_m2": 8.7e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0000000000000002,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            -0.0,
+            -1.0000000000000002,
+            0.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "rocket_docked.glb",
+        "vertex_count": 641,
+        "face_count": 1278,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 5.79434,
+        "surface_area_m2": 21.185134,
+        "h_min_m": 0.2,
+        "h_max_m": 4.6,
+        "height_span_m": 4.4,
+        "extents_obb_m": [
+          4.4,
+          2.022642,
+          1.992442
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    },
+    {
+      "branch_id": "dock",
+      "filename": "rocket_launchpad_docked.glb",
+      "glb_path": "rocket_launchpad_docked.glb",
+      "part_ids": [
+        "p13",
+        "p18"
+      ],
+      "expected_volume_m3": 12.202052,
+      "expected_area_m2": 51.941815,
+      "volume_diff_m3": 7.6e-08,
+      "area_diff_m2": 5.42e-07,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          0.0,
+          0.0,
+          1.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0000000000000002,
+            -0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0000000000000002
+          ],
+          [
+            -0.0,
+            -1.0000000000000002,
+            0.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "rocket_launchpad_docked.glb",
+        "vertex_count": 673,
+        "face_count": 1338,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 12.202052,
+        "surface_area_m2": 51.941814,
+        "h_min_m": 0.0,
+        "h_max_m": 4.6,
+        "height_span_m": 4.6,
+        "extents_obb_m": [
+          5.060185,
+          3.77481,
+          3.363405
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 171.378,
+  "finish_summary": "纯几何识别发射台 p18（3 非对称内凹孔）与火箭 p13（3 非对称插脚），多项式锚点剪枝得唯一配准解（偏航 40.000001°、水平 0.696419 m、下降 0.9 m、径向间隙 0.004 m、孔底间隙 0.03 m），独立分支 dock 两阶段对接全程 0 穿插、终态贴合间隙 0.000000 m、三销全部落入孔内（边隙 0.004 m），单件与合体 GLB 子进程复核通过。",
+  "out_dir": "t10"
+}

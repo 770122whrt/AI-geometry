@@ -1,0 +1,119 @@
+{
+  "case_id": "ood_cleanroom",
+  "mode": "unified_live",
+  "engine_code_lines_modified": 0,
+  "unified_tool_count": 21,
+  "tools_invoked": [
+    "annotate_part",
+    "build_scene_graph",
+    "evaluate_constraints",
+    "export_verify_glb",
+    "finish",
+    "fork_branch",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "query_slab_contact",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "split_components",
+    "sweep_collision",
+    "transform_parts",
+    "visual_check"
+  ],
+  "tool_call_count": 78,
+  "turns": 42,
+  "finished": true,
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 122,
+    "checked_numbers": 261
+  },
+  "vision_check_count": 5,
+  "exported_files": [
+    {
+      "branch_id": "b1",
+      "filename": "cleanroom_repaired.glb",
+      "glb_path": "cleanroom_repaired.glb",
+      "part_ids": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p11",
+        "p12",
+        "p13#r0",
+        "p13#r1"
+      ],
+      "expected_volume_m3": 18.058731,
+      "expected_area_m2": 238.042007,
+      "volume_diff_m3": 9.8e-08,
+      "area_diff_m2": 3.3e-08,
+      "volume_invariance_ok": true,
+      "topology_ok": true,
+      "frame_mapping": {
+        "source_up_axis": [
+          -0.0,
+          1.0,
+          -0.0
+        ],
+        "glb_up_axis": [
+          0.0,
+          1.0,
+          0.0
+        ],
+        "source_to_glb_rotation": [
+          [
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "elevation_invariance_ok": true
+      },
+      "passed_verification": true,
+      "reloaded": {
+        "glb_path": "cleanroom_repaired.glb",
+        "vertex_count": 272,
+        "face_count": 508,
+        "watertight": true,
+        "boundary_edges": 0,
+        "non_manifold_edges": 0,
+        "duplicate_faces": 0,
+        "volume_m3": 18.058731,
+        "surface_area_m2": 238.042007,
+        "h_min_m": -0.14,
+        "h_max_m": 3.2,
+        "height_span_m": 3.34,
+        "extents_obb_m": [
+          6.8,
+          5.0,
+          3.34
+        ],
+        "cap_area_m2": null,
+        "max_upper_vertex_disp_m": null
+      }
+    }
+  ],
+  "passed": true,
+  "elapsed_s": 422.651,
+  "finish_summary": "零元数据四面封闭洁净实验室：13 个匿名网格（含 1 个 2 连通块合并网格 p13）全部按几何证据识别；门 A 在 28.5198° 与推车 p05 干涉（重叠 28.5723°–75.5176°），门 B 全程无接触；最小门洞净距 0.4800 m 不达阈值；分支 b1 中仅平移推车后全部约束通过（净距 1.2739 m、双门零接触），导出 cleanroom_repaired.glb 水密验证通过。"
+}

@@ -1,0 +1,167 @@
+{
+  "task_id": "t09",
+  "task_number": "Task 09",
+  "title": "纯几何识别匿名部件及其几何归属并构建场景图",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": false,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "annotate_part",
+    "build_scene_graph",
+    "compare_shapes",
+    "evaluate_constraints",
+    "finish",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "query_slab_contact",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "visual_check"
+  ],
+  "tool_call_count": 53,
+  "turns": 19,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 69,
+    "checked_numbers": 121
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 3,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "disagree",
+    "disagree",
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "disagree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_v1_perspective.png",
+      "verdicts": [
+        {
+          "claim": "The scene shows three vertical walls around a horizontal floor slab, with the front side open",
+          "verdict": "agree",
+          "reason": "The image displays a left, back, and right wall enclosing a floor, with the foreground open to the viewer."
+        },
+        {
+          "claim": "A door with jambs, lintel, leaf and a small knob sits in the left wall at floor level",
+          "verdict": "agree",
+          "reason": "A large door structure with a swung-open leaf and a small knob is visible on the left wall, resting at floor level."
+        },
+        {
+          "claim": "A square window with a thin pane is mounted high on the back wall, above floor level",
+          "verdict": "disagree",
+          "reason": "The back wall holds a framed picture, whereas the window-like structure with a pane is located on the right wall."
+        },
+        {
+          "claim": "A framed picture hangs on the solid right wall and a chair stands free on the floor",
+          "verdict": "disagree",
+          "reason": "The framed picture is on the back wall, not the right wall (which holds a window). A chair is present on the floor near the left wall."
+        }
+      ],
+      "usage": {
+        "input_tokens": 672,
+        "output_tokens": 1587,
+        "total_tokens": 2259
+      },
+      "latency_ms": 8134.63
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "The highlighted window assembly (frame plus pane) is a square opening elevated above the floor, located on the far back wall rather than on the side walls",
+          "verdict": "agree",
+          "reason": "The framed window with pane is clearly raised above the floor and sits on the left/back wall of the corner view, not on the right-hand wall."
+        },
+        {
+          "claim": "The picture frame with its solid panel is mounted flat on one side wall (the right-hand wall of the render)",
+          "verdict": "agree",
+          "reason": "The framed solid panel (p07/p10/p06) lies flush against the right-hand wall of the render."
+        },
+        {
+          "claim": "The doorway with a leaf stands at floor level in the other side wall (the left-hand wall of the render)",
+          "verdict": "agree",
+          "reason": "The door frame and leaf (p05/p03) extend down to the floor and are located on the left-hand wall of the render."
+        }
+      ],
+      "usage": {
+        "input_tokens": 669,
+        "output_tokens": 21368,
+        "total_tokens": 22037
+      },
+      "latency_ms": 110154.08
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_top.png",
+      "verdicts": [
+        {
+          "claim": "In top view the room footprint is rectangular with three perimeter walls and one open side",
+          "verdict": "agree",
+          "reason": "The top view shows a rectangular floor area bounded by a labeled BACK WALL, LEFT WALL and RIGHT WALL, with the fourth (front) edge labeled OPEN FRONT."
+        },
+        {
+          "claim": "A chair-like small object sits on the floor inside the footprint, away from the walls",
+          "verdict": "disagree",
+          "reason": "A small square object (p15) is visible inside the footprint, but it is placed close to the LEFT WALL rather than away from the walls."
+        }
+      ],
+      "usage": {
+        "input_tokens": 625,
+        "output_tokens": 523,
+        "total_tokens": 1148
+      },
+      "latency_ms": 3237.61
+    }
+  ],
+  "exported_files": [],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 215.131,
+  "finish_summary": "全部 18 个匿名网格已用纯几何证据识别：房间 g1 含地板/左墙/后墙/右墙、门组件（门扇+把手+两根全等竖梃+过梁）、窗组件（窗框+玻璃）、画框+画板、椅子；g2/g3 的 4 个网格为房外独立模型，标为 unknown。",
+  "out_dir": "t09"
+}

@@ -1,0 +1,27 @@
+{
+  "task": "t05",
+  "variant": "narrow_room",
+  "mode": "b2",
+  "model": "b2-deterministic",
+  "run_id": "t05_narrow_room_b2",
+  "turns": 0,
+  "repair_attempts": 1,
+  "elapsed_s": 0.156,
+  "threshold_m": 1.0,
+  "best_initial_position": null,
+  "branch_checks": {
+    "pos1": {
+      "all_pass": false,
+      "door_distance_m": 0.47
+    },
+    "pos1_fix": {
+      "all_pass": false,
+      "door_distance_m": 1.12,
+      "du_m": 0.65,
+      "dv_m": 0.0
+    }
+  },
+  "reference": "t05 (narrow_room, thr=1.00m): repairs pass",
+  "passed_acceptance": false,
+  "failure_reason": "b2_fixed_right_shift_violated_bounds_or_wall"
+}

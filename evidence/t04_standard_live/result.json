@@ -1,0 +1,32 @@
+{
+  "task": "t04",
+  "variant": "standard",
+  "mode": "agent",
+  "model": "deepseek-chat",
+  "run_id": "t04_standard_live",
+  "turns": 8,
+  "elapsed_s": 39.206,
+  "statuses": {
+    "furniture_count": "pass",
+    "footprint_in_floor": "pass",
+    "door_clearance": "fail",
+    "wall_penetration": "pass"
+  },
+  "expected_statuses": {
+    "furniture_count": "pass",
+    "footprint_in_floor": "pass",
+    "door_clearance": "fail",
+    "wall_penetration": "pass"
+  },
+  "door_distance_m": 0.47,
+  "threshold_m": 1.0,
+  "expected_threshold_m": 1.0,
+  "threshold_matched": true,
+  "provenance": {
+    "checked_refs": 22,
+    "checked_numbers": 26
+  },
+  "reference": "thr=1.00m, door=fail",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

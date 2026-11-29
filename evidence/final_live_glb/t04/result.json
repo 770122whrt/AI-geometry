@@ -1,0 +1,127 @@
+{
+  "task_id": "t04",
+  "task_number": "Task 04",
+  "title": "房间家具摆放四项合规性审查（只检查不修改）",
+  "model_key": "C",
+  "source_format": "glb",
+  "mode": "unified_live",
+  "llm_model": "deepseek-chat",
+  "thinking": false,
+  "loaded_spatial_map": true,
+  "unified_tool_count": 21,
+  "unified_tool_names": [
+    "list_parts",
+    "inspect_part",
+    "split_components",
+    "compare_shapes",
+    "measure_relation",
+    "inspect_slab_features",
+    "query_slab_contact",
+    "slice_section",
+    "annotate_part",
+    "build_scene_graph",
+    "fork_branch",
+    "transform_parts",
+    "edit_geometry",
+    "solve_rigid_registration",
+    "sweep_collision",
+    "evaluate_constraints",
+    "render_view",
+    "visual_check",
+    "export_verify_glb",
+    "read_kb",
+    "finish"
+  ],
+  "tools_invoked": [
+    "build_scene_graph",
+    "evaluate_constraints",
+    "finish",
+    "inspect_part",
+    "inspect_slab_features",
+    "list_parts",
+    "measure_relation",
+    "read_kb",
+    "render_view",
+    "slice_section",
+    "visual_check"
+  ],
+  "tool_call_count": 17,
+  "turns": 15,
+  "finished": true,
+  "stop_reason": "finish",
+  "provenance_ok": true,
+  "provenance_summary": {
+    "checked_refs": 56,
+    "checked_numbers": 98
+  },
+  "provenance_error": null,
+  "vision_enabled": true,
+  "vision_model": "deepseek-flash",
+  "vision_check_count": 2,
+  "vision_verdicts": [
+    "agree",
+    "agree",
+    "agree",
+    "agree",
+    "agree"
+  ],
+  "vision_checks": [
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_room_v2.png",
+      "verdicts": [
+        {
+          "claim": "The chair (highlighted) sits near the left wall doorway, within the 1 m door-clearance arc",
+          "verdict": "agree",
+          "reason": "The highlighted chair is positioned beside the left wall doorway and visually falls inside the shaded dashed clearance area."
+        },
+        {
+          "claim": "The chair footprint lies entirely inside the floor boundary and does not intersect any wall",
+          "verdict": "agree",
+          "reason": "The blue chair square is fully within the room floor area and is separated from the wall edges."
+        },
+        {
+          "claim": "There is only one piece of furniture (a chair) visible in the room; doors, windows and pictures are not furniture",
+          "verdict": "agree",
+          "reason": "Only the highlighted chair appears as furniture; the doorway and other architectural labels are not furniture items."
+        }
+      ],
+      "usage": {
+        "input_tokens": 567,
+        "output_tokens": 844,
+        "total_tokens": 1411
+      },
+      "latency_ms": 5471.85
+    },
+    {
+      "status": "ok",
+      "model": "deepseek-flash",
+      "image_path": "views/main_iso.png",
+      "verdicts": [
+        {
+          "claim": "The highlighted chair stands upright on the floor and is separated from the surrounding walls",
+          "verdict": "agree",
+          "reason": "The chair (p15) is visible upright with its legs on the floor, positioned in the door opening without visibly touching the wall surfaces."
+        },
+        {
+          "claim": "The chair is the only furniture object in the room",
+          "verdict": "agree",
+          "reason": "Only the highlighted chair is visible in the space; no other furniture objects appear in the room."
+        }
+      ],
+      "usage": {
+        "input_tokens": 617,
+        "output_tokens": 453,
+        "total_tokens": 1070
+      },
+      "latency_ms": 3109.19
+    }
+  ],
+  "exported_files": [],
+  "spatial_map_exported": "spatial_map.json",
+  "passed": true,
+  "elapsed_s": 93.84,
+  "finish_summary": "Model C 家具合规审查：家具数量通过、占地通过、穿墙通过；距门距离不通过（椅子 p15 距左墙门洞仅 0.4700 m < 1.000 m）。",
+  "out_dir": "t04"
+}

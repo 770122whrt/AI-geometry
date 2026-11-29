@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aigeo"
+version = "0.1.0"
+description = "AI-Geometry spatial reasoning agent and deterministic geometry kernel"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "scipy",
+    "trimesh",
+    "manifold3d",
+    "shapely>=2.0",
+    "pydantic>=2.0",
+    "openai",
+    "Pillow",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+formats = [
+    "ifcopenshell",
+    "usd-core==25.05",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--basetemp=tests/.sandbox"
+markers = [
+    "live: tests that call a live LLM API",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

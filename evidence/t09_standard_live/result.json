@@ -1,0 +1,205 @@
+{
+  "task": "t09",
+  "variant": "standard",
+  "mode": "agent",
+  "model": "deepseek-chat",
+  "run_id": "t09_standard_live",
+  "turns": 24,
+  "elapsed_s": 124.182,
+  "identified_count": 14,
+  "unknown_count": 0,
+  "roles": {
+    "floor": [
+      "p03"
+    ],
+    "wall": [
+      "p05",
+      "p06",
+      "p08"
+    ],
+    "door_frame_jamb": [
+      "p04",
+      "p16"
+    ],
+    "door_frame_header": [
+      "p09"
+    ],
+    "door_leaf": [
+      "p12"
+    ],
+    "door_handle": [
+      "p02"
+    ],
+    "window_frame": [
+      "p01"
+    ],
+    "window_glass": [
+      "p14"
+    ],
+    "picture_frame": [
+      "p07"
+    ],
+    "picture_canvas": [
+      "p10"
+    ],
+    "chair": [
+      "p15"
+    ]
+  },
+  "identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Largest horizontal thin slab 4.8x4.0x0.12 m, elev [0.000,0.120], area 40.512 m^2; supports 7 parts resting on it.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Vertical slab 4.0x3.0x0.2 m, elev [0.120,3.120], 1 floor-level through-opening (door cutout, touches_bottom=True); door jamb p04 embedded at 0 m gap.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Corrected per V1 visual check: 4.0x3.0x0.2 m solid vertical slab (0 through-openings) mounting picture frame p07 (gap 0.015 m) and canvas p10 (gap 0.0 m); right-hand wall relative to the open front.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "room_shell",
+      "host_wall_side": null,
+      "evidence": "Corrected per V1 visual check: 5.2x3.0x0.2 m vertical slab with the elevated through-opening (touches_bottom=False); window parts p01/p14 attach here and it is the wall the picture is NOT on. Wall opposite the open front (back wall).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Slab 2.1x0.26x0.05 m, elev [0.120,2.220]; host_slab=p05 (left wall), gap 0.0 m, behind_opening=True, touches_bottom=True.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_frame_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Slab 2.1x0.26x0.05 m, elev [0.120,2.220]; host_slab=p05 (left wall), gap 0.0 m, behind_opening=True, touches_bottom=True.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_frame_header",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Slab 0.9x0.26x0.05 m at elev [2.170,2.220] spanning the top of the p04/p16 jambs (gap 0.0 m, touching); host_slab=p04, left-wall door cutout region.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "evidence": "Panel 2.03x0.88x0.04 m, elev [0.130,2.160]; host_slab=p16 (jamb), gap 0.0088 m, behind_opening=False; hinged panel filling the left-wall floor-level cutout.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": null,
+      "evidence": "0.07x0.07x0.07 m knob at elev [1.085,1.155]; host_slab=p12 (door leaf), gap 0.0003 m.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p01",
+      "source_part_id": "p01",
+      "is_subregion": false,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Hollow surround 1.4x1.4x0.24 m, elev [1.020,2.420]; host_slab=p08 (back wall), gap 0.0 m, behind_opening=True, touches_bottom=False (elevated opening).",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "evidence": "Thin pane 1.28x1.28x0.02 m, elev [1.080,2.360], recessed in frame p01; host_slab=p08 (back wall), gap 0.06 m, behind_opening=True, touches_bottom=False.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_frame",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "Hollow surround 1.04x0.74x0.025 m, elev [1.400,2.140]; host_slab=p06 (right wall, 0 openings), gap 0.015 m, behind_opening=False.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p10",
+      "source_part_id": "p10",
+      "is_subregion": false,
+      "role": "picture_canvas",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "evidence": "Thin backing panel 1.2x0.9x0.08 m, elev [1.320,2.220], inside frame p07; host_slab=p06, gap 0.0 m, behind_opening=False.",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "evidence": "Compact freestanding non-slab 0.9x0.5x0.46 m, elev [0.120,1.020] starting exactly at floor top (0.120 m); host_slab=None, resting on floor p03 (gap 0.0000 m, a_on_b=True, touching), >=0.47 m clear of every wall.",
+      "missing_info": null
+    }
+  ],
+  "room_params_summary": {
+    "net_width_m": 4.8,
+    "net_depth_m": 4.0,
+    "wall_height_m": 3.0,
+    "wall_thickness_m": 0.2
+  },
+  "v1_visual_check": "ok",
+  "provenance": {
+    "checked_refs": 52,
+    "checked_numbers": 67
+  },
+  "reference": "t09 (standard): pure-geometry roles + host walls + room_params ±1mm",
+  "passed_acceptance": true,
+  "failure_reason": ""
+}

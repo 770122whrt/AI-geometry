@@ -1,0 +1,1634 @@
+{
+  "t06_stages": [
+    {
+      "file": "/models/t06_4_8m_square.glb",
+      "width_m": 4.8,
+      "window_shape": "square",
+      "label": "4.8 m · 初始方窗",
+      "window_center_u_m": 2.4,
+      "left_right_margin_m": 1.7,
+      "watertight_parts": 14
+    },
+    {
+      "file": "/models/t06_6_0m_square.glb",
+      "width_m": 6.0,
+      "window_shape": "square",
+      "label": "6.0 m · 单侧加宽",
+      "window_center_u_m": 3.0,
+      "left_right_margin_m": 2.3,
+      "watertight_parts": 14
+    },
+    {
+      "file": "/models/t06_6_0m_circle.glb",
+      "width_m": 6.0,
+      "window_shape": "circle",
+      "label": "6.0 m · 等面积圆窗",
+      "window_center_u_m": 3.0,
+      "left_right_margin_m": 2.2101,
+      "watertight_parts": 14
+    },
+    {
+      "file": "/models/t06_5_4m_circle.glb",
+      "width_m": 5.4,
+      "window_shape": "circle",
+      "label": "5.4 m · 自动重居中",
+      "window_center_u_m": 2.7,
+      "left_right_margin_m": 1.9101,
+      "watertight_parts": 14
+    }
+  ],
+  "rocket_section": {
+    "outer_polygon": [
+      [
+        1.5,
+        -1.8
+      ],
+      [
+        -1.25,
+        -1.8
+      ],
+      [
+        -1.5,
+        -1.8
+      ],
+      [
+        -1.5,
+        1.5
+      ],
+      [
+        -1.5,
+        1.8
+      ],
+      [
+        1.25,
+        1.8
+      ],
+      [
+        1.5,
+        1.8
+      ],
+      [
+        1.5,
+        -1.5
+      ]
+    ],
+    "sockets": [
+      {
+        "label": "socket_1",
+        "centroid_uv": [
+          0.3826,
+          -0.2722
+        ],
+        "dims_m": [
+          0.208,
+          0.308
+        ],
+        "depth_m": 0.43,
+        "coords": [
+          [
+            0.5467,
+            -0.3594
+          ],
+          [
+            0.5254,
+            -0.3708
+          ],
+          [
+            0.3631,
+            -0.457
+          ],
+          [
+            0.3463,
+            -0.4254
+          ],
+          [
+            0.2185,
+            -0.1851
+          ],
+          [
+            0.3808,
+            -0.0988
+          ],
+          [
+            0.4021,
+            -0.0874
+          ],
+          [
+            0.5299,
+            -0.3278
+          ]
+        ]
+      },
+      {
+        "label": "socket_2",
+        "centroid_uv": [
+          0.0647,
+          0.4534
+        ],
+        "dims_m": [
+          0.208,
+          0.288
+        ],
+        "depth_m": 0.43,
+        "coords": [
+          [
+            0.2407,
+            0.4292
+          ],
+          [
+            0.2111,
+            0.4135
+          ],
+          [
+            -0.0136,
+            0.294
+          ],
+          [
+            -0.025,
+            0.3154
+          ],
+          [
+            -0.1113,
+            0.4777
+          ],
+          [
+            0.1134,
+            0.5972
+          ],
+          [
+            0.143,
+            0.6129
+          ],
+          [
+            0.2293,
+            0.4506
+          ]
+        ]
+      },
+      {
+        "label": "socket_3",
+        "centroid_uv": [
+          -0.4048,
+          -0.0907
+        ],
+        "dims_m": [
+          0.178,
+          0.248
+        ],
+        "depth_m": 0.43,
+        "coords": [
+          [
+            -0.268,
+            -0.1584
+          ],
+          [
+            -0.2863,
+            -0.1681
+          ],
+          [
+            -0.4252,
+            -0.2419
+          ],
+          [
+            -0.4387,
+            -0.2165
+          ],
+          [
+            -0.5416,
+            -0.023
+          ],
+          [
+            -0.4027,
+            0.0509
+          ],
+          [
+            -0.3845,
+            0.0606
+          ],
+          [
+            -0.2816,
+            -0.1329
+          ]
+        ]
+      }
+    ],
+    "pins": [
+      {
+        "label": "pin_1",
+        "centroid_uv": [
+          0.3826,
+          -0.2722
+        ],
+        "dims_m": [
+          0.2,
+          0.3
+        ],
+        "length_m": 0.4,
+        "coords": [
+          [
+            0.5413,
+            -0.3577
+          ],
+          [
+            0.453,
+            -0.4047
+          ],
+          [
+            0.3647,
+            -0.4516
+          ],
+          [
+            0.2943,
+            -0.3192
+          ],
+          [
+            0.2239,
+            -0.1868
+          ],
+          [
+            0.3122,
+            -0.1398
+          ],
+          [
+            0.4005,
+            -0.0929
+          ],
+          [
+            0.4709,
+            -0.2253
+          ]
+        ]
+      },
+      {
+        "label": "pin_2",
+        "centroid_uv": [
+          0.0647,
+          0.4534
+        ],
+        "dims_m": [
+          0.2,
+          0.28
+        ],
+        "length_m": 0.4,
+        "coords": [
+          [
+            0.2353,
+            0.4309
+          ],
+          [
+            0.1116,
+            0.3652
+          ],
+          [
+            -0.012,
+            0.2994
+          ],
+          [
+            -0.0589,
+            0.3877
+          ],
+          [
+            -0.1059,
+            0.476
+          ],
+          [
+            0.0177,
+            0.5417
+          ],
+          [
+            0.1414,
+            0.6075
+          ],
+          [
+            0.1883,
+            0.5192
+          ]
+        ]
+      },
+      {
+        "label": "pin_3",
+        "centroid_uv": [
+          -0.4048,
+          -0.0907
+        ],
+        "dims_m": [
+          0.17,
+          0.24
+        ],
+        "length_m": 0.4,
+        "coords": [
+          [
+            -0.2734,
+            -0.1567
+          ],
+          [
+            -0.3485,
+            -0.1966
+          ],
+          [
+            -0.4235,
+            -0.2365
+          ],
+          [
+            -0.4625,
+            -0.1633
+          ],
+          [
+            -0.4799,
+            -0.1306
+          ],
+          [
+            -0.5362,
+            -0.0246
+          ],
+          [
+            -0.4612,
+            0.0153
+          ],
+          [
+            -0.3861,
+            0.0552
+          ],
+          [
+            -0.3298,
+            -0.0508
+          ]
+        ]
+      }
+    ]
+  },
+  "workcell_section": {
+    "outer_polygon": [
+      [
+        -1.12,
+        -1.32
+      ],
+      [
+        -1.12,
+        -0.9075
+      ],
+      [
+        -1.12,
+        1.32
+      ],
+      [
+        -0.77,
+        1.32
+      ],
+      [
+        1.12,
+        1.32
+      ],
+      [
+        1.12,
+        -0.9075
+      ],
+      [
+        1.12,
+        -1.32
+      ],
+      [
+        0.77,
+        -1.32
+      ]
+    ],
+    "sockets": [
+      {
+        "label": "socket_1",
+        "centroid_uv": [
+          0.64,
+          0.74
+        ],
+        "dims_m": [
+          0.168,
+          0.168
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            0.6014,
+            0.656
+          ],
+          [
+            0.556,
+            0.656
+          ],
+          [
+            0.556,
+            0.7786
+          ],
+          [
+            0.556,
+            0.824
+          ],
+          [
+            0.6786,
+            0.824
+          ],
+          [
+            0.724,
+            0.824
+          ],
+          [
+            0.724,
+            0.7014
+          ],
+          [
+            0.724,
+            0.656
+          ]
+        ]
+      },
+      {
+        "label": "socket_2",
+        "centroid_uv": [
+          -0.68,
+          -0.12
+        ],
+        "dims_m": [
+          0.088,
+          0.188
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            -0.7002,
+            -0.214
+          ],
+          [
+            -0.724,
+            -0.214
+          ],
+          [
+            -0.724,
+            -0.0768
+          ],
+          [
+            -0.724,
+            -0.026
+          ],
+          [
+            -0.6598,
+            -0.026
+          ],
+          [
+            -0.636,
+            -0.026
+          ],
+          [
+            -0.636,
+            -0.1632
+          ],
+          [
+            -0.636,
+            -0.214
+          ]
+        ]
+      },
+      {
+        "label": "socket_3",
+        "centroid_uv": [
+          -0.52,
+          0.82
+        ],
+        "dims_m": [
+          0.103,
+          0.153
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            -0.5551,
+            0.7685
+          ],
+          [
+            -0.5965,
+            0.7685
+          ],
+          [
+            -0.5965,
+            0.8437
+          ],
+          [
+            -0.5965,
+            0.8715
+          ],
+          [
+            -0.4849,
+            0.8715
+          ],
+          [
+            -0.4435,
+            0.8715
+          ],
+          [
+            -0.4435,
+            0.7963
+          ],
+          [
+            -0.4435,
+            0.7685
+          ]
+        ]
+      },
+      {
+        "label": "socket_4",
+        "centroid_uv": [
+          0.56,
+          0.18
+        ],
+        "dims_m": [
+          0.088,
+          0.178
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            0.5191,
+            0.136
+          ],
+          [
+            0.471,
+            0.136
+          ],
+          [
+            0.471,
+            0.2002
+          ],
+          [
+            0.471,
+            0.224
+          ],
+          [
+            0.6009,
+            0.224
+          ],
+          [
+            0.649,
+            0.224
+          ],
+          [
+            0.649,
+            0.1598
+          ],
+          [
+            0.649,
+            0.136
+          ]
+        ]
+      },
+      {
+        "label": "socket_5",
+        "centroid_uv": [
+          -0.58,
+          -0.78
+        ],
+        "dims_m": [
+          0.098,
+          0.138
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            -0.6025,
+            -0.849
+          ],
+          [
+            -0.629,
+            -0.849
+          ],
+          [
+            -0.629,
+            -0.7483
+          ],
+          [
+            -0.629,
+            -0.711
+          ],
+          [
+            -0.5575,
+            -0.711
+          ],
+          [
+            -0.531,
+            -0.711
+          ],
+          [
+            -0.531,
+            -0.8117
+          ],
+          [
+            -0.531,
+            -0.849
+          ]
+        ]
+      },
+      {
+        "label": "socket_6",
+        "centroid_uv": [
+          0.08,
+          0.95
+        ],
+        "dims_m": [
+          0.11,
+          0.11
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            0.0547,
+            0.895
+          ],
+          [
+            0.025,
+            0.895
+          ],
+          [
+            0.025,
+            0.9753
+          ],
+          [
+            0.025,
+            1.005
+          ],
+          [
+            0.1053,
+            1.005
+          ],
+          [
+            0.135,
+            1.005
+          ],
+          [
+            0.135,
+            0.9247
+          ],
+          [
+            0.135,
+            0.895
+          ]
+        ]
+      },
+      {
+        "label": "socket_7",
+        "centroid_uv": [
+          0.04,
+          -0.92
+        ],
+        "dims_m": [
+          0.11,
+          0.11
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            -0.015,
+            -0.8947
+          ],
+          [
+            -0.015,
+            -0.865
+          ],
+          [
+            0.0653,
+            -0.865
+          ],
+          [
+            0.095,
+            -0.865
+          ],
+          [
+            0.095,
+            -0.9453
+          ],
+          [
+            0.095,
+            -0.975
+          ],
+          [
+            0.0147,
+            -0.975
+          ],
+          [
+            -0.015,
+            -0.975
+          ]
+        ]
+      },
+      {
+        "label": "socket_8",
+        "centroid_uv": [
+          0.62,
+          -0.68
+        ],
+        "dims_m": [
+          0.093,
+          0.093
+        ],
+        "depth_m": 0.185,
+        "coords": [
+          [
+            0.5986,
+            -0.7265
+          ],
+          [
+            0.5735,
+            -0.7265
+          ],
+          [
+            0.5735,
+            -0.6586
+          ],
+          [
+            0.5735,
+            -0.6335
+          ],
+          [
+            0.6414,
+            -0.6335
+          ],
+          [
+            0.6665,
+            -0.6335
+          ],
+          [
+            0.6665,
+            -0.7014
+          ],
+          [
+            0.6665,
+            -0.7265
+          ]
+        ]
+      }
+    ],
+    "pins": [
+      {
+        "label": "pin_1",
+        "centroid_uv": [
+          0.64,
+          0.74
+        ],
+        "dims_m": [
+          0.16,
+          0.16
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            0.64,
+            0.66
+          ],
+          [
+            0.56,
+            0.66
+          ],
+          [
+            0.56,
+            0.74
+          ],
+          [
+            0.56,
+            0.82
+          ],
+          [
+            0.64,
+            0.82
+          ],
+          [
+            0.72,
+            0.82
+          ],
+          [
+            0.72,
+            0.74
+          ],
+          [
+            0.72,
+            0.66
+          ]
+        ]
+      },
+      {
+        "label": "pin_2",
+        "centroid_uv": [
+          -0.68,
+          -0.12
+        ],
+        "dims_m": [
+          0.08,
+          0.18
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            -0.68,
+            -0.21
+          ],
+          [
+            -0.72,
+            -0.21
+          ],
+          [
+            -0.72,
+            -0.12
+          ],
+          [
+            -0.72,
+            -0.03
+          ],
+          [
+            -0.68,
+            -0.03
+          ],
+          [
+            -0.64,
+            -0.03
+          ],
+          [
+            -0.64,
+            -0.12
+          ],
+          [
+            -0.64,
+            -0.21
+          ]
+        ]
+      },
+      {
+        "label": "pin_3",
+        "centroid_uv": [
+          -0.52,
+          0.82
+        ],
+        "dims_m": [
+          0.095,
+          0.145
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            -0.52,
+            0.7725
+          ],
+          [
+            -0.5925,
+            0.7725
+          ],
+          [
+            -0.5925,
+            0.82
+          ],
+          [
+            -0.5925,
+            0.8675
+          ],
+          [
+            -0.52,
+            0.8675
+          ],
+          [
+            -0.4475,
+            0.8675
+          ],
+          [
+            -0.4475,
+            0.82
+          ],
+          [
+            -0.4475,
+            0.7725
+          ]
+        ]
+      },
+      {
+        "label": "pin_4",
+        "centroid_uv": [
+          0.56,
+          0.18
+        ],
+        "dims_m": [
+          0.08,
+          0.17
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            0.475,
+            0.18
+          ],
+          [
+            0.475,
+            0.22
+          ],
+          [
+            0.56,
+            0.22
+          ],
+          [
+            0.645,
+            0.22
+          ],
+          [
+            0.645,
+            0.18
+          ],
+          [
+            0.645,
+            0.14
+          ],
+          [
+            0.56,
+            0.14
+          ],
+          [
+            0.475,
+            0.14
+          ]
+        ]
+      },
+      {
+        "label": "pin_5",
+        "centroid_uv": [
+          -0.58,
+          -0.78
+        ],
+        "dims_m": [
+          0.09,
+          0.13
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            -0.58,
+            -0.845
+          ],
+          [
+            -0.625,
+            -0.845
+          ],
+          [
+            -0.625,
+            -0.78
+          ],
+          [
+            -0.625,
+            -0.715
+          ],
+          [
+            -0.58,
+            -0.715
+          ],
+          [
+            -0.535,
+            -0.715
+          ],
+          [
+            -0.535,
+            -0.78
+          ],
+          [
+            -0.535,
+            -0.845
+          ]
+        ]
+      },
+      {
+        "label": "pin_6",
+        "centroid_uv": [
+          0.62,
+          -0.68
+        ],
+        "dims_m": [
+          0.085,
+          0.085
+        ],
+        "length_m": 0.16,
+        "coords": [
+          [
+            0.62,
+            -0.7225
+          ],
+          [
+            0.5775,
+            -0.7225
+          ],
+          [
+            0.5775,
+            -0.68
+          ],
+          [
+            0.5775,
+            -0.6375
+          ],
+          [
+            0.62,
+            -0.6375
+          ],
+          [
+            0.6625,
+            -0.6375
+          ],
+          [
+            0.6625,
+            -0.68
+          ],
+          [
+            0.6625,
+            -0.7225
+          ]
+        ]
+      }
+    ]
+  },
+  "t09_identifications": [
+    {
+      "target_id": "p03",
+      "source_part_id": "p03",
+      "is_subregion": false,
+      "role": "floor",
+      "assembly": "room_shell",
+      "host_wall_side": "floor",
+      "confidence": "high",
+      "evidence": "Horizontal thin slab 4.8x4.0x0.12 m, elev [-0.12,0.00] m, top face h=0, supports walls p05/p06/p08 and chair p15 (face_contact, contact_area 0.0121 m^2) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_04_WQFQTYOi9MyywoAcGX7b7824]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p05",
+      "source_part_id": "p05",
+      "is_subregion": false,
+      "role": "left_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [4.5,1.5824,-0.1505]; hosts one floor-level through-opening 1.00x2.10 m with sill=0.00 m (door cutout) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_VXizZ2f0NAh9ezgc1KTr6346]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p08",
+      "source_part_id": "p08",
+      "is_subregion": false,
+      "role": "back_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Vertical slab 5.2x3.0x0.2 m elev [0,3] m at centroid [7.0,1.4912,-2.1]; hosts one elevated through-opening 1.40x1.40 m with sill=0.90 m (window cutout), overlapped by p01/p14 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_dLrr4GpH2wfP5IeO5w2H9604][#call_04_En7k230dAwHx5OMmlbCA7611]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p06",
+      "source_part_id": "p06",
+      "is_subregion": false,
+      "role": "right_wall",
+      "assembly": "room_shell",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Vertical slab 4.0x3.0x0.2 m elev [0,3] m at centroid [9.5,1.5,0.0]; inspect_slab_features reports no matching openings (solid); carries picture assembly p07/p10 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_X7MasEloTi7y5w6Z6vLq5878][#call_06_c3xgyNp4JhOetXjyMR9g9528]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p12",
+      "source_part_id": "p12",
+      "is_subregion": false,
+      "role": "door_leaf",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Thin vertical panel 2.03x0.88x0.04 m (elev 0.010-2.040 m, thin along wall normal), dist 0.0603 m from left wall p05, overlaps door opening (sill 0.0 m, wh 1.0x2.10); nests between jamb p16 (0.0088 m) and lintel p09 (0.0100 m); carries handle p02 (solid_overlap, 0.0000091 m^3) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_03_3BBcCNfpsrC50v1C2sNK8099][#call_01_8IyOXxhZMHbU3vFNUtHW0861]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p02",
+      "source_part_id": "p02",
+      "is_subregion": false,
+      "role": "door_handle",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "7 mm-scale solid, analytic sphere match R=0.035 m (vol err 2.8%), solid_overlap with door leaf p12 (inter_vol 0.0000091 m^3) at 1.0 m height — handle knob on leaf [#call_01_AU4rgkBCacfJx884JYIO5313][#call_01_8IyOXxhZMHbU3vFNUtHW0861]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p04",
+      "source_part_id": "p04",
+      "is_subregion": false,
+      "role": "door_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Jamb mullion 2.10x0.26x0.05 m spanning elev 0-2.10 m; embedded 0.20 m into left wall p05 and overlaps the floor-level opening; congruent to p16 (sym_err 0.0, scale 1.0) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_00_dLNFUCNimjPQceyTCqFX6465][#call_03_hlQFxHCG7EJ6JGBx55p14015]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p16",
+      "source_part_id": "p16",
+      "is_subregion": false,
+      "role": "door_jamb",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Second jamb mullion 2.10x0.26x0.05 m, elev 0-2.10 m; embedded 0.20 m into left wall p05, overlaps floor-level opening; congruent with p04 [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_01_rCxUiQPugtGnXvjG68vLP5769][#call_03_hlQFxHCG7EJ6JGBx55p14015]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p09",
+      "source_part_id": "p09",
+      "is_subregion": false,
+      "role": "door_lintel",
+      "assembly": "door",
+      "host_wall_side": "left",
+      "confidence": "high",
+      "evidence": "Horizontal bar 0.90x0.26x0.05 m at elev 2.05-2.10 m, embedded 0.20 m in left wall p05, spans above door opening (top of 2.10 m opening), face_contact with jamb p04 (contact_area 0.013 m^2, 90 deg) [#call_00_8s7RpZviBwpbbR2zzlqj0297][#call_02_ElRulD4uf7JgWz2nMp5p9194][#call_05_mlxrmvvJdOCD4gL0NQ6a6185]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p01",
+      "source_part_id": "p01",
+      "is_subregion": false,
+      "role": "window_frame",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Hollow surround 1.40x1.40x0.24 m elev 0.90-2.30 m, embedded 0.20 m in back wall p08 and exactly overlaps the elevated through-opening 1.40x1.40 m sill 0.90 m; encloses pane p14 (face_contact, contact_area 0.1024 m^2) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_En7k230dAwHx5OMmlbCA7611][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p14",
+      "source_part_id": "p14",
+      "is_subregion": false,
+      "role": "window_glass",
+      "assembly": "window",
+      "host_wall_side": "back",
+      "confidence": "high",
+      "evidence": "Thin pane 1.28x1.28x0.02 m elev 0.96-2.24 m, inset 0.06 m from back wall p08, coplanar face_contact with frame p01 (90 deg, contact_area 0.1024 m^2); sits inside the 1.40x1.40 m elevated opening [#call_01_AU4rgkBCacfJx884JYIO5313][#call_05_SH5N44E3DGOmCXzkIfO95455][#call_03_HBHDr9YfN5Dv1ZHjNuGf1373]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p07",
+      "source_part_id": "p07",
+      "is_subregion": false,
+      "role": "picture_frame",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Rectangular thin ring 1.04x0.74x0.025 m elev 1.28-2.02 m, 0.015 m from solid right wall p06, overlaps_through_opening=False; face_contact with panel p10 (contact_area 0.0890 m^2, 0 deg) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_06_c3xgyNp4JhOetXjyMR9g9528][#call_02_iyDh5rz0tAicFXO09wTE5876]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p10",
+      "source_part_id": "p10",
+      "is_subregion": false,
+      "role": "picture_panel",
+      "assembly": "picture",
+      "host_wall_side": "right",
+      "confidence": "high",
+      "evidence": "Solid panel 1.20x0.90x0.08 m elev 1.20-2.10 m nested in picture frame p07 (face_contact 0.089 m^2) and touching right wall p06 (dist 0.0000 m, no through-opening) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_07_Rg3J5vtPBXbQdKPE0baj9592][#call_02_iyDh5rz0tAicFXO09wTE5876]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p15",
+      "source_part_id": "p15",
+      "is_subregion": false,
+      "role": "chair",
+      "assembly": "chair",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Freestanding furniture 0.90x0.50x0.46 m elev 0-0.90 m, face_contact on floor p03 top (h=0, contact_area 0.0121 m^2, fp_overlap 0.2300 m^2), no wall attachment; 5th nearest neighbor is floor; seat/back multi-level (up_faces=2, down_faces=3) [#call_01_AU4rgkBCacfJx884JYIO5313][#call_04_WQFQTYOi9MyywoAcGX7b7824]",
+      "missing_info": null
+    },
+    {
+      "target_id": "p11",
+      "source_part_id": "p11",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g2; 2.5 m cube at centroid [-5.25,1.25,0.0], 8.60 m surface distance from room floor p03 — not part of the room enclosure, no role in room [#call_00_Yiffv28sbrlBUsbkCWGM7266][#call_01_IyJ1Ta4ANpLLdYPHbJUX1040]",
+      "missing_info": "Separate model group g2, 8.60 m from room; lacks any room-attachment evidence, and no metadata to name it."
+    },
+    {
+      "target_id": "p17",
+      "source_part_id": "p17",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g2; analytic sphere R=1.000 m (vol err 0.101%), 0.80 m from p11, far outside room — no room role [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g2 sphere; no room attachment and no naming metadata."
+    },
+    {
+      "target_id": "p13",
+      "source_part_id": "p13",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g3; 4.40x2.02x1.99 m body elev 1.10-5.50 m, 2.60 m from left wall p05; outside room enclosure [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g3 above/outside the room shell; no room-attachment evidence, no metadata."
+    },
+    {
+      "target_id": "p18",
+      "source_part_id": "p18",
+      "is_subregion": false,
+      "role": "unknown",
+      "assembly": "unknown",
+      "host_wall_side": null,
+      "confidence": "high",
+      "evidence": "Separate spatial group g3; 3.60x3.00x0.60 m plinth/base elev 0-0.60 m beneath p13; outside room enclosure, not touching floor p03 footprint interior [#call_00_Yiffv28sbrlBUsbkCWGM7266]",
+      "missing_info": "Separate model group g3 base; no room-attachment evidence, no metadata."
+    }
+  ],
+  "t09_trace_highlights": [
+    {
+      "call_id": "call_00_gObqa69LmxQHrCTZ1H523959",
+      "tool_name": "read_kb",
+      "details_hash": "9a94d7a9c855d7cf",
+      "preview": "# Identify: Anonymous room geometry and enclosure membership"
+    },
+    {
+      "call_id": "call_02_ElRulD4uf7JgWz2nMp5p9194",
+      "tool_name": "query_slab_contact",
+      "details_hash": "edf0738dabdca069",
+      "preview": "query_slab_contact(p09, p05): dist=0.0000 m, attached=True, embedded=True (depth=0.2000 m), overlaps_opening=True, opening_sill=0.0, opening"
+    },
+    {
+      "call_id": "call_04_WQFQTYOi9MyywoAcGX7b7824",
+      "tool_name": "measure_relation",
+      "details_hash": "0ede4c4cbe0e6901",
+      "preview": "measure_relation(p15, p03): topology=face_contact, surf_dist=0.000000 m, cen_dist=1.804156 m, planar_angle=90.0 deg, inter_vol=0.000000000 m"
+    },
+    {
+      "call_id": "call_02_yBfq6fW5VuExUxhRm4Pm9423",
+      "tool_name": "annotate_part",
+      "details_hash": "a6c6c76bdd405840",
+      "preview": "Annotated p04 as 'door_jamb' (assembly=door, confidence=high)."
+    },
+    {
+      "call_id": "call_02_RxcmuClulzbvTqaZfBML5395",
+      "tool_name": "annotate_part",
+      "details_hash": "72207bf87bb6e2a3",
+      "preview": "Annotated p13 as 'unknown' (assembly=unknown, confidence=high)."
+    },
+    {
+      "call_id": "call_00_EKNYs61sGo0YYRPyIrlz0355",
+      "tool_name": "finish",
+      "details_hash": "898921a45705378e",
+      "preview": "Task finished."
+    }
+  ],
+  "t10_trace_highlights": [
+    {
+      "call_id": "call_00_7N8y6UyUq1WsO77qJR6W3897",
+      "tool_name": "read_kb",
+      "details_hash": "9a94d7a9c855d7cf",
+      "preview": "# Identify: Anonymous room geometry and enclosure membership"
+    },
+    {
+      "call_id": "call_01_Zo1hTap6ewAhmGX4yted8122",
+      "tool_name": "inspect_slab_features",
+      "details_hash": "e10acc33b0abf034",
+      "preview": "inspect_slab_features(p18, mode=openings): no matching slab/socket/pin features detected"
+    },
+    {
+      "call_id": "call_00_wCYJbZVzEhKLtgMCZmgQ9040",
+      "tool_name": "measure_relation",
+      "details_hash": "5586fed4ff1c7268",
+      "preview": "measure_relation(p13, p18): topology=separated, surf_dist=0.500016 m, cen_dist=2.626557 m, planar_angle=90.0 deg, inter_vol=0.000000000 m^3,"
+    },
+    {
+      "call_id": "call_01_f0n5c8lC9S28Bz44huNw8166",
+      "tool_name": "export_verify_glb",
+      "details_hash": "fa77e161bc037407",
+      "preview": "export_verify_glb(rocket_launchpad_docked.glb, branch=dock, parts=2): passed=True, wt=True, boundary=0, non_manifold=0, dup_faces=0, vol=12."
+    },
+    {
+      "call_id": "call_01_HoKBHKBAICE6nfsYIWNy0743",
+      "tool_name": "slice_section",
+      "details_hash": "45ceeaab746b545c",
+      "preview": "slice_section(h_world=0.500000 m, ref=world):"
+    },
+    {
+      "call_id": "call_00_w6hDyM0is4gzpjYakHbc6121",
+      "tool_name": "finish",
+      "details_hash": "99eb9526b6577c82",
+      "preview": "Task finished."
+    }
+  ],
+  "ood_results": {
+    "ood_cleanroom": {
+      "case_id": "ood_cleanroom",
+      "mode": "unified_live",
+      "engine_code_lines_modified": 0,
+      "unified_tool_count": 21,
+      "tools_invoked": [
+        "annotate_part",
+        "build_scene_graph",
+        "evaluate_constraints",
+        "export_verify_glb",
+        "finish",
+        "fork_branch",
+        "inspect_part",
+        "inspect_slab_features",
+        "list_parts",
+        "measure_relation",
+        "query_slab_contact",
+        "read_kb",
+        "render_view",
+        "slice_section",
+        "split_components",
+        "sweep_collision",
+        "transform_parts",
+        "visual_check"
+      ],
+      "tool_call_count": 78,
+      "turns": 42,
+      "finished": true,
+      "provenance_ok": true,
+      "provenance_summary": {
+        "checked_refs": 122,
+        "checked_numbers": 261
+      },
+      "vision_check_count": 5,
+      "exported_files": [
+        {
+          "branch_id": "b1",
+          "filename": "cleanroom_repaired.glb",
+          "glb_path": "cleanroom_repaired.glb",
+          "part_ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p04",
+            "p05",
+            "p06",
+            "p07",
+            "p08",
+            "p09",
+            "p10",
+            "p11",
+            "p12",
+            "p13#r0",
+            "p13#r1"
+          ],
+          "expected_volume_m3": 18.058731,
+          "expected_area_m2": 238.042007,
+          "volume_diff_m3": 9.8e-08,
+          "area_diff_m2": 3.3e-08,
+          "volume_invariance_ok": true,
+          "topology_ok": true,
+          "frame_mapping": {
+            "source_up_axis": [
+              -0.0,
+              1.0,
+              -0.0
+            ],
+            "glb_up_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "source_to_glb_rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "elevation_invariance_ok": true
+          },
+          "passed_verification": true,
+          "reloaded": {
+            "glb_path": "cleanroom_repaired.glb",
+            "vertex_count": 272,
+            "face_count": 508,
+            "watertight": true,
+            "boundary_edges": 0,
+            "non_manifold_edges": 0,
+            "duplicate_faces": 0,
+            "volume_m3": 18.058731,
+            "surface_area_m2": 238.042007,
+            "h_min_m": -0.14,
+            "h_max_m": 3.2,
+            "height_span_m": 3.34,
+            "extents_obb_m": [
+              6.8,
+              5.0,
+              3.34
+            ],
+            "cap_area_m2": null,
+            "max_upper_vertex_disp_m": null
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_s": 422.651,
+      "finish_summary": "零元数据四面封闭洁净实验室：13 个匿名网格（含 1 个 2 连通块合并网格 p13）全部按几何证据识别；门 A 在 28.5198° 与推车 p05 干涉（重叠 28.5723°–75.5176°），门 B 全程无接触；最小门洞净距 0.4800 m 不达阈值；分支 b1 中仅平移推车后全部约束通过（净距 1.2739 m、双门零接触），导出 cleanroom_repaired.glb 水密验证通过。",
+      "trace_highlights": [
+        {
+          "call_id": "call_00_i8sKwODrJbnrpr5yYSmJ2891",
+          "tool_name": "read_kb",
+          "details_hash": "9a94d7a9c855d7cf",
+          "preview": "# Identify: Anonymous room geometry and enclosure membership"
+        },
+        {
+          "call_id": "call_04_uXm3u0CO3WeGTMPbYVUs0378",
+          "tool_name": "query_slab_contact",
+          "details_hash": "83dac89b22af29ca",
+          "preview": "query_slab_contact(p13#r0, p09): dist=0.0005 m, attached=True, embedded=True (depth=0.1600 m), overlaps_opening=True, opening_sill=1.0, open"
+        },
+        {
+          "call_id": "call_01_KQ07PtoaqLxu3YgxBlQi7397",
+          "tool_name": "measure_relation",
+          "details_hash": "fa16b867989cbf05",
+          "preview": "measure_relation(p12, p09): topology=separated, surf_dist=4.600000 m, cen_dist=4.800383 m, planar_angle=0.0 deg, inter_vol=0.000000000 m^3, "
+        },
+        {
+          "call_id": "call_02_GkuHCbQOorUKJGbZpetZ3967",
+          "tool_name": "annotate_part",
+          "details_hash": "76f00d50858cd2f6",
+          "preview": "Annotated p06 as 'door_leaf' (assembly=door_B, confidence=high)."
+        },
+        {
+          "call_id": "call_00_vMyBtosMburUZenAVvS93270",
+          "tool_name": "evaluate_constraints",
+          "details_hash": "39981bd8ca599eea",
+          "preview": "evaluate_constraints(branch=main, all_pass=False):"
+        },
+        {
+          "call_id": "call_01_RFXeAbzfcmEsuvZqPdWt6686",
+          "tool_name": "measure_relation",
+          "details_hash": "d57419365e159d6e",
+          "preview": "measure_relation(p05, p11): topology=face_contact, surf_dist=0.000000 m, cen_dist=2.539022 m, planar_angle=0.0 deg, inter_vol=0.000000000 m^"
+        },
+        {
+          "call_id": "call_00_UezJwxCZiSqERrK5t0cS6000",
+          "tool_name": "finish",
+          "details_hash": "26db831e46e32a29",
+          "preview": "Task finished."
+        }
+      ]
+    },
+    "ood_workcell": {
+      "case_id": "ood_workcell",
+      "mode": "unified_live",
+      "engine_code_lines_modified": 0,
+      "unified_tool_count": 21,
+      "tools_invoked": [
+        "annotate_part",
+        "export_verify_glb",
+        "finish",
+        "fork_branch",
+        "inspect_part",
+        "inspect_slab_features",
+        "list_parts",
+        "measure_relation",
+        "read_kb",
+        "render_view",
+        "slice_section",
+        "solve_rigid_registration",
+        "split_components",
+        "sweep_collision",
+        "transform_parts",
+        "visual_check"
+      ],
+      "tool_call_count": 40,
+      "turns": 35,
+      "finished": true,
+      "provenance_ok": true,
+      "provenance_summary": {
+        "checked_refs": 104,
+        "checked_numbers": 260
+      },
+      "vision_check_count": 2,
+      "exported_files": [
+        {
+          "branch_id": "dock",
+          "filename": "workcell_docked.glb",
+          "glb_path": "workcell_docked.glb",
+          "part_ids": [
+            "p01",
+            "p02"
+          ],
+          "expected_volume_m3": 3.696358,
+          "expected_area_m2": 30.68452,
+          "volume_diff_m3": 1.87e-07,
+          "area_diff_m2": 1.15e-07,
+          "volume_invariance_ok": true,
+          "topology_ok": true,
+          "frame_mapping": {
+            "source_up_axis": [
+              -0.0,
+              1.0,
+              -0.0
+            ],
+            "glb_up_axis": [
+              0.0,
+              1.0,
+              0.0
+            ],
+            "source_to_glb_rotation": [
+              [
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                1.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                1.0
+              ]
+            ],
+            "elevation_invariance_ok": true
+          },
+          "passed_verification": true,
+          "reloaded": {
+            "glb_path": "workcell_docked.glb",
+            "vertex_count": 152,
+            "face_count": 296,
+            "watertight": true,
+            "boundary_edges": 0,
+            "non_manifold_edges": 0,
+            "duplicate_faces": 0,
+            "volume_m3": 3.696358,
+            "surface_area_m2": 30.68452,
+            "h_min_m": 0.0,
+            "h_max_m": 1.08,
+            "height_span_m": 1.08,
+            "extents_obb_m": [
+              2.96,
+              2.56,
+              1.08
+            ],
+            "cap_area_m2": null,
+            "max_upper_vertex_disp_m": null
+          }
+        }
+      ],
+      "passed": true,
+      "elapsed_s": 215.079,
+      "finish_summary": "p03 为不良品（pin_1 0.210×0.210 m 超出全部槽最大值 0.168×0.168 m），p01 为合格品，经 127.5° 偏航 + 1.012423 m 水平平移高空对准后竖直扫掠 0.62 m 零穿插压入，6 销最小径向间隙 0.004 m，workcell_docked.glb 水密导出通过。",
+      "trace_highlights": [
+        {
+          "call_id": "call_00_QTwtzLKRZHRC8ew84d7a6722",
+          "tool_name": "read_kb",
+          "details_hash": "9a94d7a9c855d7cf",
+          "preview": "# Identify: Anonymous room geometry and enclosure membership"
+        },
+        {
+          "call_id": "call_00_r0Bzuf37ppvojosizBkp9017",
+          "tool_name": "inspect_slab_features",
+          "details_hash": "a636fd4453f96810",
+          "preview": "inspect_slab_features(p01, mode=protruding_pins): protruding_pins=6 (bearing_h=1.2000m, area=3.6097m^2, pivot=[0.85, 1.2, 0.55]; pin_1(mrr=0"
+        },
+        {
+          "call_id": "call_00_DWqNYsP9G1EMshQrN8xQ1275",
+          "tool_name": "fork_branch",
+          "details_hash": "bf72971e072b728d",
+          "preview": "Forked branch 'dock' from 'main'."
+        },
+        {
+          "call_id": "call_01_WWPwZvbioGS1T3mxY0s04145",
+          "tool_name": "inspect_part",
+          "details_hash": "d540965d8a3237f6",
+          "preview": "Part p01 (dock): OBB=(2.1, 1.76, 0.66) m, elev=[0.4200, 1.0800] m (span=0.6600 m), area=10.5636 m^2, vol=1.068920 m^3, wt=True, comps=1"
+        },
+        {
+          "call_id": "call_00_b9eHtkkCldi8nVbpbDQw4099",
+          "tool_name": "slice_section",
+          "details_hash": "8b63f272f9899098",
+          "preview": "slice_section(h_world=0.840000 m, ref=part_min):"
+        },
+        {
+          "call_id": "call_00_YJePeaQmVvHdnIy4xZBh0862",
+          "tool_name": "slice_section",
+          "details_hash": "334724dd044dba08",
+          "preview": "slice_section(h_world=0.419900 m, ref=world):"
+        },
+        {
+          "call_id": "call_00_xxijLctextmjiD5wnQRw2461",
+          "tool_name": "finish",
+          "details_hash": "8124b3ec047b6267",
+          "preview": "Task finished."
+        }
+      ]
+    }
+  }
+}
