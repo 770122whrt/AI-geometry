@@ -2,7 +2,7 @@
 
 ## 统一 21 工具 Agent 实盘
 
-实盘存档共 **14/14** 通过。通过状态沿用运行清单的验收标志，依据任务结束、报告溯源和启用视觉时的调用记录。题 02 和 03 的 A/C 子题各计一次运行。
+实盘存档共 **14/14** 通过（共核对 `1000` 处工具引用、`1631` 个报告小数）。通过状态沿用运行清单的验收标志，依据任务结束、报告溯源和启用视觉时的调用记录。题 02 和 03 的 A/C 子题各计一次运行。
 详见[GLB 实盘汇总](final_live_glb/summary.md)。
 
 | 输入格式 | 场景 | 通过/运行数 | 覆盖题数 |
@@ -28,7 +28,9 @@
 | `t10` | IFC / standard | `deepseek-chat` | PASS | 23 / 29 / 4 | 92 / 163 | [结果](final_live_ifc/t10/result.json) · [报告](final_live_ifc/t10/report.md) · [trace](final_live_ifc/t10/trace.jsonl) |
 | `t04` | USD / standard | `deepseek-chat` | PASS | 20 / 29 / 3 | 57 / 77 | [结果](final_live_usd/t04/result.json) · [报告](final_live_usd/t04/report.md) · [trace](final_live_usd/t04/trace.jsonl) |
 
-## 历史 B2 对照与本地回归
+## B2 规则基线对照与扰动评测
+
+说明：`B2` 规则基线的全部 10 个案例均可通过 `python -m aigeo run <t04|t05|t09> --b2` 或 `python tools/run_replay_all.py` 在本地离线重跑（无需 API Key）；对应实盘配对可经 `python tools/run_live_eval.py` 重跑。注意 `t05 / standard`（4.8 m 标准房，右移修复门距 `1.0700 m`）与 `t05 / narrow_room`（1.20 m 窄房变体，纵深退避门距 `1.5036 m`）分属不同房间尺度场景。
 
 | 题目与场景 | 验收项和参考 | B2 | Ours | 调用步数、耗时、失败原因 |
 |---|---|---|---|---|

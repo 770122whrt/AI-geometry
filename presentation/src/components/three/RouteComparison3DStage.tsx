@@ -259,7 +259,7 @@ export const RouteComparison3DStage: React.FC<RouteComparison3DStageProps> = ({
             >
               {routeIdx === 0 && '穿模 -0.24 m ✗'}
               {routeIdx === 1 && '越界 +0.38 m ✗'}
-              {routeIdx === 2 && '安全净距 1.12 m ✓'}
+              {routeIdx === 2 && '窄房门距 1.5036 m ✓'}
             </span>
           </div>
 

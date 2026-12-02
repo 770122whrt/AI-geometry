@@ -13,7 +13,7 @@ export interface DeckMeta {
 
 export const DEFAULT_DECK_META: DeckMeta = {
   mainTitle: 'AI-Geometry：可验证的三维空间理解与精确几何编辑',
-  subTitle: '自然语言驱动 · 1 mm 工业级公差 · 跨场景零样本闭环验证',
+  subTitle: '自然语言任务解析 · 确定性几何算子 · 隔离视觉交叉复核',
   presenter: '王浩宇',
   affiliation: '清华大学深圳国际研究生院',
   advisorOrTeam: '',
@@ -23,7 +23,7 @@ export const DEFAULT_DECK_META: DeckMeta = {
 };
 
 // Bumped storage key so updated defaults apply immediately
-const STORAGE_KEY = 'ai_geometry_deck_meta_v8';
+const STORAGE_KEY = 'ai_geometry_deck_meta_v9';
 
 interface DeckMetaContextValue {
   meta: DeckMeta;

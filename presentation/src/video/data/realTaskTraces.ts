@@ -24,10 +24,10 @@ export const GLOBAL_LIVE_STATS = {
   "totalRuns": 14,
   "passedRuns": 14,
   "totalTasks": 10,
-  "totalTurns": 269,
-  "totalToolCalls": 355,
-  "totalVisionChecks": 31,
-  "totalVerifiedNumbers": 1391
+  "totalTurns": 312,
+  "totalToolCalls": 413,
+  "totalVisionChecks": 38,
+  "totalVerifiedNumbers": 1631
 } as const;
 
 export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
@@ -39,7 +39,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 2,
     "verifiedNumbers": 147,
     "citations": 80,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "Agree (6/6)",
     "featuredCalls": [
       {
         "callId": "call_01_ZBWg",
@@ -91,7 +91,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 4,
     "verifiedNumbers": 180,
     "citations": 119,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "Agree (11/11)",
     "featuredCalls": [
       {
         "callId": "call_00_Sbpo",
@@ -143,7 +143,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 5,
     "verifiedNumbers": 170,
     "citations": 106,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "10 一致 / 3 几何终裁",
     "featuredCalls": [
       {
         "callId": "call_00_QssK",
@@ -195,7 +195,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 2,
     "verifiedNumbers": 98,
     "citations": 56,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "Agree (5/5)",
     "featuredCalls": [
       {
         "callId": "call_00_q4GE",
@@ -247,7 +247,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 3,
     "verifiedNumbers": 169,
     "citations": 107,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "Agree (8/8)",
     "featuredCalls": [
       {
         "callId": "call_00_VvHK",
@@ -299,7 +299,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 3,
     "verifiedNumbers": 129,
     "citations": 103,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "7 一致 / 1 几何终裁",
     "featuredCalls": [
       {
         "callId": "call_00_GKOf",
@@ -351,7 +351,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 3,
     "verifiedNumbers": 96,
     "citations": 59,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "6 一致 / 1 几何终裁",
     "featuredCalls": [
       {
         "callId": "call_00_0OWK",
@@ -403,7 +403,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 2,
     "verifiedNumbers": 138,
     "citations": 77,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "Agree (6/6)",
     "featuredCalls": [
       {
         "callId": "call_01_xW7i",
@@ -455,7 +455,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 3,
     "verifiedNumbers": 121,
     "citations": 69,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "6 一致 / 3 几何终裁",
     "featuredCalls": [
       {
         "callId": "call_00_VXiz",
@@ -507,7 +507,7 @@ export const REAL_TASK_TRACES: Record<string, RealTaskTraceSummary> = {
     "visionChecks": 4,
     "verifiedNumbers": 143,
     "citations": 75,
-    "visionVerdict": "Agree ✓",
+    "visionVerdict": "8 一致 / 2 几何终裁",
     "featuredCalls": [
       {
         "callId": "call_01_6gm5",

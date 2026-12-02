@@ -144,7 +144,7 @@ export const Slide06RoomAlgorithms: React.FC<CommonSlideProps> = (props) => {
               <div className="rounded-xl bg-white border-2 border-rose-200 p-2.5 flex flex-col justify-between text-center">
                 <div className="text-[24px] font-black text-rose-600 pt-0.5">② 0°–90° 连续扫掠</div>
                 <div className="flex-1 mt-1.5 rounded-lg bg-rose-100/80 flex items-center justify-center px-2 text-[19px] font-black text-rose-950">
-                  精准检出 28.5° 挡门禁区
+                  检出 20.9°–77.1° 干涉区
                 </div>
               </div>
 

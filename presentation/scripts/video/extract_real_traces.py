@@ -7,6 +7,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[3]
 EVIDENCE_DIR = ROOT / "evidence" / "final_live_glb"
+EXTRA_OFFICIAL_RUNS = [
+    ROOT / "evidence" / "final_live_usd" / "t04" / "result.json",
+    ROOT / "evidence" / "final_live_ifc" / "t10" / "result.json",
+]
 OUT_TS = ROOT / "presentation" / "src" / "video" / "data" / "realTaskTraces.ts"
 
 TASK_SPECS = [
@@ -143,6 +147,16 @@ def main() -> None:
         total_vision += vision_count
         total_verified_nums += verified_nums
 
+        n_ag = sum(1 for v in verdicts if v == "agree")
+        n_dis = sum(1 for v in verdicts if v == "disagree")
+        n_un = sum(1 for v in verdicts if v == "unsure")
+        if vision_count == 0:
+            vis_str = "Verified ✓"
+        elif n_dis == 0 and n_un == 0:
+            vis_str = f"Agree ({n_ag}/{len(verdicts)})"
+        else:
+            vis_str = f"{n_ag} 一致 / {n_dis + n_un} 几何终裁"
+
         records[key] = {
             "taskKey": key,
             "displayTitle": display_title,
@@ -151,9 +165,18 @@ def main() -> None:
             "visionChecks": vision_count,
             "verifiedNumbers": verified_nums,
             "citations": citations,
-            "visionVerdict": "Agree ✓" if vision_count > 0 else "Verified ✓",
+            "visionVerdict": vis_str,
             "featuredCalls": merged_calls[:5],
         }
+
+    for extra_res in EXTRA_OFFICIAL_RUNS:
+        if extra_res.is_file():
+            res = json.loads(extra_res.read_text(encoding="utf-8"))
+            total_turns += int(res.get("turns", 0))
+            total_calls += int(res.get("tool_call_count", 0))
+            total_vision += int(res.get("vision_check_count", 0))
+            prov = res.get("provenance_summary") or {}
+            total_verified_nums += int(prov.get("checked_numbers", 0) or 0)
 
     ts_code = (
         "// Auto-extracted from authentic live traces in evidence/final_live_glb/\n"

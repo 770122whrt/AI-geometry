@@ -10,10 +10,10 @@ export const AlgorithmEvaluationDashboard: React.FC = () => {
         <div className="bg-gradient-to-r from-[#7030A0] via-[#513F9D] to-[#3B1B7A] px-5 py-3.5 text-white flex items-center justify-between shrink-0">
           <div>
             <div className="text-[28px] font-black tracking-tight leading-none">
-              任务与扰动测试全通
+              任务与扰动成对测试
             </div>
             <div className="text-[16px] font-extrabold text-white/90 mt-1">
-              覆盖尺寸缩窄 · 33° 旋转 · 指令改写 · 构件粘连
+              标准场景与 B2 同为 3/3 · 7 组扰动变体拉开差距
             </div>
           </div>
           <span className="font-mono-num text-[42px] font-black text-white/30 leading-none">
@@ -78,10 +78,10 @@ export const AlgorithmEvaluationDashboard: React.FC = () => {
         <div className="bg-gradient-to-r from-[#225CAF] via-[#0284C7] to-[#0369A1] px-5 py-3.5 text-white flex items-center justify-between shrink-0">
           <div>
             <div className="text-[28px] font-black tracking-tight leading-none">
-              跨三维格式零误差兼容
+              跨三维格式几何一致性
             </div>
             <div className="text-[16px] font-extrabold text-white/90 mt-1">
-              不同工业软件导出文件直接读入 · 误差 &lt; 0.01 mm
+              不同软件导出格式直接读入 · 实测偏差 &lt; 0.01 mm
             </div>
           </div>
           <span className="font-mono-num text-[42px] font-black text-white/30 leading-none">
@@ -161,22 +161,22 @@ export const AlgorithmEvaluationDashboard: React.FC = () => {
           </div>
 
           <div className="py-2.5 px-4 rounded-xl bg-[#C2410C] text-white text-center text-[18.5px] font-black shrink-0">
-            全流程 99 次独立视觉抽检 · 13 次方位存疑自动打回重算
+            实盘 99 项视觉判断：84 一致 · 13 分歧与 2 存疑均由几何终裁
           </div>
         </div>
       </div>
 
       {/* =====================================================================
-          QUADRANT 04: Zero Numeric Hallucination & Offline Reproducibility
+          QUADRANT 04: Numeric Provenance & Offline Reproducibility
       ===================================================================== */}
       <div className="rounded-2xl overflow-hidden border-2 border-slate-200 shadow-lg bg-[#F0FDF7] flex flex-col justify-between min-h-0">
         <div className="bg-gradient-to-r from-[#059669] via-[#0D9488] to-[#047857] px-5 py-3.5 text-white flex items-center justify-between shrink-0">
           <div>
             <div className="text-[28px] font-black tracking-tight leading-none">
-              输出零幻觉与离线复现
+              数值溯源与离线复现
             </div>
             <div className="text-[16px] font-extrabold text-white/90 mt-1">
-              逐个绑定底层计算真值 · 彻底杜绝大模型编造数字
+              报告小数绑定工具调用记录 · 支持无网哈希回放
             </div>
           </div>
           <span className="font-mono-num text-[42px] font-black text-white/30 leading-none">
@@ -187,22 +187,22 @@ export const AlgorithmEvaluationDashboard: React.FC = () => {
         <div className="p-4 flex-1 min-h-0 flex flex-col justify-between gap-3">
           <div className="flex-1 grid grid-cols-2 gap-4">
             <div className="rounded-2xl bg-white border-2 border-emerald-300 p-4 flex flex-col items-center justify-center text-center">
-              <div className="font-mono-num text-[42px] font-black text-emerald-600 leading-none">
-                1,912 / 1,912
+              <div className="font-mono-num text-[40px] font-black text-emerald-600 leading-none">
+                2,152 / 2,152
               </div>
-              <div className="text-[20px] font-black text-slate-900 mt-2">输出数字零幻觉</div>
-              <div className="text-[14.5px] font-bold text-slate-500 mt-0.5">100% 溯源几何引擎真值</div>
+              <div className="text-[20px] font-black text-slate-900 mt-2">报告小数工具溯源</div>
+              <div className="text-[14px] font-bold text-slate-500 mt-0.5">官方14组1,631 + 跨界2组521</div>
             </div>
 
             <div className="rounded-2xl bg-white border-2 border-purple-200 p-4 flex flex-col items-center justify-center text-center">
-              <div className="text-[42px] font-black text-[#7030A0] leading-none">100% 一致</div>
-              <div className="text-[20px] font-black text-slate-900 mt-2">断网离线一键复现</div>
-              <div className="text-[14.5px] font-bold text-slate-500 mt-0.5">导出模型全部闭合无破洞</div>
+              <div className="text-[40px] font-black text-[#7030A0] leading-none">哈希一致</div>
+              <div className="text-[20px] font-black text-slate-900 mt-2">离线轨迹与 B2 复算</div>
+              <div className="text-[14px] font-bold text-slate-500 mt-0.5">无需 API Key 本地可重跑</div>
             </div>
           </div>
 
           <div className="py-2.5 px-4 rounded-xl bg-[#059669] text-white text-center text-[18.5px] font-black shrink-0">
-            未绑定计算记录的数字自动拦截重写 · 确保工程审图绝对可信
+            未绑定 [#call_id] 工具返回的小数自动拦截退回重写
           </div>
         </div>
       </div>

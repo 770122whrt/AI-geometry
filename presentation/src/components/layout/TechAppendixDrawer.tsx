@@ -69,10 +69,10 @@ export const TechAppendixDrawer: React.FC<TechAppendixDrawerProps> = ({ open, on
                 <div className="space-y-4">
                   <div className="grid grid-cols-4 gap-3">
                     {[
-                      { k: '统一实盘 + 赛题外泛化', v: '16 / 16 PASS', sub: '12 GLB + 1 USD + 1 IFC + 2 OOD' },
-                      { k: '注册工具集套数', v: '1 套 (21 原语)', sub: '零题目专属硬编码函数' },
-                      { k: '报告小数溯源校验', v: '100% 零幻觉', sub: '1,391+ 个小数绑定 SHA-256' },
-                      { k: '离线零 Key Replay', v: '100% 哈希一致', sub: '干净无网沙箱独立复核' },
+                      { k: '统一实盘 + 赛题外测试', v: '16 / 16 PASS', sub: '12 GLB + 1 USD + 1 IFC + 2 OOD' },
+                      { k: '注册工具集套数', v: '1 套 (21 工具)', sub: '共享同一组通用几何算子' },
+                      { k: '报告小数溯源校验', v: '2,152 项匹配', sub: '官方14组1,631 + 跨界2组521' },
+                      { k: '离线零 Key 复算', v: 'Replay + B2', sub: '轨迹回放与10组B2基线可重跑' },
                     ].map((card) => (
                       <div key={card.k} className="p-3.5 rounded-xl bg-slate-50 border border-slate-200">
                         <div className="text-[11px] text-slate-500 font-medium">{card.k}</div>
@@ -95,11 +95,12 @@ export const TechAppendixDrawer: React.FC<TechAppendixDrawerProps> = ({ open, on
                       <tbody className="divide-y divide-slate-100 font-mono-num">
                         {[
                           ['t09 (零元数据语义建图)', 'GLB (Y-up)', '19 轮 / 53 次', '69 / 121 OK', '215.1s'],
+                          ['t05 (多摆位比选与标准房修复)', 'GLB (Y-up)', '40 轮 / 50 次', '107 / 169 OK', '287.8s'],
                           ['t06 (连续参数化圆窗联动)', 'GLB (Y-up)', '32 轮 / 35 次', '103 / 129 OK', '220.2s'],
                           ['t08 (0°-90° 连续扫掠二分)', 'GLB (Y-up)', '37 轮 / 38 次', '77 / 138 OK', '522.2s'],
                           ['t10 (火箭异形三销对接)', 'GLB (Y-up)', '27 轮 / 32 次', '75 / 143 OK', '195.8s'],
-                          ['t04 (跨格式原生 Z-up 审图)', 'USD (Z-up)', '17 轮 / 20 次', '62 / 131 OK', '118.4s'],
-                          ['t10 (跨格式原生 Z-up 对接)', 'IFC (Z-up)', '27 轮 / 33 次', '58 / 109 OK', '204.6s'],
+                          ['t04 (跨格式原生 Z-up 审图)', 'USD (Z-up)', '20 轮 / 29 次', '57 / 77 OK', '127.9s'],
+                          ['t10 (跨格式原生 Z-up 对接)', 'IFC (Z-up)', '23 轮 / 29 次', '92 / 163 OK', '171.4s'],
                         ].map((r) => (
                           <tr key={r[0]} className="hover:bg-purple-50/40">
                             <td className="px-3 py-2 font-sans font-semibold text-slate-800">{r[0]}</td>
@@ -186,16 +187,20 @@ export const TechAppendixDrawer: React.FC<TechAppendixDrawerProps> = ({ open, on
                 <div className="space-y-3 text-xs leading-relaxed">
                   {[
                     {
-                      title: '1. 纯几何语义的认识论边界',
-                      desc: '零元数据可严格证明“物体位于封闭围合组 g1 内、宿主墙具抬高贯通洞（窗）”，但房间业务名称（如“主卧/洁净室编号”）在无文本元数据时诚实标记为 unknown，绝不臆造。',
+                      title: '1. 纯几何语义边界与测量基准面约定',
+                      desc: '零元数据可证明几何围合与贯通开口关系，但房间业务名称与功能在缺少元数据时必须标记为 unknown。同时需明确测量基准面：如 Task 01 椅子相对门洞横向偏移按左墙内表面（u=0）计为 +0.7000 m，若按 0.200 m 厚墙体中心面（u=-0.10 m）计则为 +0.8000 m。',
                     },
                     {
-                      title: '2. 完全焊死且无平面分界的网格拆分边界',
-                      desc: '当前支持拓扑连通块拆分及正交板件平面分解；若多个曲面有机零件在建模导出时被布尔焊死为单一水密流形且无几何棱线分界，纯几何算子无法凭空恢复原零件身份（这也正是我们下一代引入局部逆向 CAD 反编译与部件潜空间的原因）。',
+                      title: '2. 匿名碎片重组与焊死网格边界',
+                      desc: '当前支持拓扑连通块拆分与正交板件平面分解；若同一家具在导出时碎裂为多个互不接触的匿名子网格，或多个曲面构件被布尔焊死为无平面棱线分界的单一水密流形，现有纯几何算子仍可能漏归组或无法还原原零件边界。',
                     },
                     {
-                      title: '3. 非水密开口薄壳的实体布尔边界',
-                      desc: '开口单层薄壳可精确测量表面最短距离与投影面积，但因不围成闭合体积，三维实体穿入体积（manifold3d）仅对闭合水密流形定义完备。',
+                      title: '3. 旋转扫掠采样分辨率与开口薄壳边界',
+                      desc: '门扇旋转扫掠采用安全区间排除与 0.1° 二分加密（非纯解析临界角求根），若碰撞仅发生在窄于步长容差的极窄角度区间内仍存在漏检风险；单层非水密薄壳仅定义表面距离与投影，不定义三维实体交集体积。',
+                    },
+                    {
+                      title: '4. 数值溯源保障范围、持平结果与时延开销',
+                      desc: '[#call_id] 溯源保证报告中的小数真实出自工具返回，但无法单独防止“调对工具却选错参照物”（需依赖多分支复验与子进程重读）；在未扰动标准场景（3/3）上规则脚本 B2 与 Agent 持平且耗时 <1 s，而实盘 Agent 需 50–522 s（7–40 轮），优势主要体现在指令改写、尺寸缩窄与拓扑变化场景（7/7 vs 1/7）。',
                     },
                   ].map((b) => (
                     <div key={b.title} className="p-4 rounded-xl bg-slate-50 border border-slate-200">

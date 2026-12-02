@@ -39,8 +39,17 @@ def _unified_live_summary(root: Path) -> list[str]:
 
     all_runs = [record for runs in cohorts.values() for _, record in runs]
     total_passed = sum(record["passed"] for record in all_runs)
+    total_refs = sum(
+        int((record.get("provenance_summary") or {}).get("checked_refs", 0) or 0)
+        for record in all_runs
+    )
+    total_nums = sum(
+        int((record.get("provenance_summary") or {}).get("checked_numbers", 0) or 0)
+        for record in all_runs
+    )
     lines.append(
-        f"实盘存档共 **{total_passed}/{len(all_runs)}** 通过。通过状态沿用运行清单的验收标志，"
+        f"实盘存档共 **{total_passed}/{len(all_runs)}** 通过（共核对 `{total_refs}` 处工具引用、"
+        f"`{total_nums}` 个报告小数）。通过状态沿用运行清单的验收标志，"
         "依据任务结束、报告溯源和启用视觉时的调用记录。题 02 和 03 的 A/C 子题各计一次运行。"
     )
     if (root / "final_live_glb" / "summary.md").is_file():
@@ -174,7 +183,13 @@ def generate_summary_markdown(outputs_root: Path | str) -> Path:
         "",
         *_unified_live_summary(root),
         "",
-        "## 历史 B2 对照与本地回归",
+        "## B2 规则基线对照与扰动评测",
+        "",
+        "说明：`B2` 规则基线的全部 10 个案例均可通过 `python -m aigeo run <t04|t05|t09> --b2` "
+        "或 `python tools/run_replay_all.py` 在本地离线重跑（无需 API Key）；对应实盘配对可经 "
+        "`python tools/run_live_eval.py` 重跑。注意 `t05 / standard`（4.8 m 标准房，右移修复门距 "
+        "`1.0700 m`）与 `t05 / narrow_room`（1.20 m 窄房变体，纵深退避门距 `1.5036 m`）"
+        "分属不同房间尺度场景。",
         "",
         "| 题目与场景 | 验收项和参考 | B2 | Ours | 调用步数、耗时、失败原因 |",
         "|---|---|---|---|---|",

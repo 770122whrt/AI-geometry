@@ -277,7 +277,7 @@ const Task03Scene3D: React.FC<{ p: number }> = ({ p }) => {
   const showSphere = p >= 0.52;
   const sliceH = THREE.MathUtils.lerp(
     0.05,
-    0.1835,
+    0.1747,
     THREE.MathUtils.smoothstep((p - 0.52) / 0.48, 0, 1)
   );
 
@@ -662,15 +662,15 @@ export const Video3DViewport: React.FC<{
       case 't03':
         return p < 0.52
           ? '地板 19.20 − 椅并集 0.23 = 18.97m²'
-          : '球截面 S = 1.00m² → 高度 h = 0.1835m';
+          : '球截面 S = 1.00m² → 高度 h = 0.1747m';
       case 't04':
         return p < 0.55
           ? '标准阈值 1.0m → 实测 0.470m [违规]'
           : '口语改写 1200mm → 1.20m [4/4 全过]';
       case 't05':
         return p < 0.45
-          ? '1.2m 窄房：写死右移撞穿右墙 [FAIL]'
-          : '沿纵深自适应修复 → 门距 1.5036m ✓';
+          ? '标准房右移→1.0700m | 1.2m窄房右移穿墙[FAIL]'
+          : '1.2m窄房变体：沿纵深退避 → 门距 1.5036m ✓';
       case 't06': {
         const tags = [
           '状态 1/4：4.8m 标准方窗',

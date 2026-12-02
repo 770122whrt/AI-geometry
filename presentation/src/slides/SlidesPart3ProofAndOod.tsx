@@ -274,9 +274,9 @@ export const Slide10EvaluationAndAblation: React.FC<CommonSlideProps> = (props) 
     <SlideShell
       {...props}
       sectionNum="05"
-      title="实测成绩单：全量测试通过率、跨格式精度与零幻觉核验"
+      title="定量评测汇总：对照基线、跨格式一致性与数值溯源"
       maxSteps={1}
-      takeaway="实测总结：16/16 任务全通 · 跨格式误差 < 0.01mm · 视觉拦下 83.3% 异常 · 1,912 个数字零幻觉。"
+      takeaway="标准场景与 B2 同为 3/3；7 组扰动 7/7 vs 1/7 · 跨格式偏差 < 0.01mm · 16 组实盘共 2,152 个小数绑定工具记录。"
     >
       <AlgorithmEvaluationDashboard />
     </SlideShell>

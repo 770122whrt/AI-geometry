@@ -29,7 +29,7 @@ export const ArchitecturePillarsMatrix: React.FC<ArchitecturePillarsMatrixProps>
         <ArrowRight className="w-6 h-6 text-emerald-600" />
         <div className="px-4 py-1.5 rounded-xl bg-emerald-600 text-white text-[18px] font-extrabold flex items-center gap-2">
           <CheckCircle2 className="w-5 h-5" />
-          零误差封闭 3D 模型 (GLB / USD / IFC)
+          水密校验三维模型 (GLB / USD / IFC)
         </div>
       </div>
 
@@ -118,9 +118,9 @@ export const ArchitecturePillarsMatrix: React.FC<ArchitecturePillarsMatrixProps>
           }`}
         >
           <div className="px-5 py-2.5 bg-gradient-to-r from-[#225CAF] to-[#161F62] text-white flex items-center justify-between shrink-0">
-            <span className="text-[21px] font-black">机制 ②：21 个原子几何算子</span>
+            <span className="text-[21px] font-black">机制 ②：21 个通用几何算子</span>
             <span className="text-[16px] font-extrabold bg-white/20 px-3 py-0.5 rounded-xl">
-              零业务死代码 · 跨界通用
+              无题目专属分支 · 跨场景复用
             </span>
           </div>
 
@@ -248,7 +248,7 @@ export const ArchitecturePillarsMatrix: React.FC<ArchitecturePillarsMatrixProps>
         </div>
 
         {/* =================================================================
-            机制 ④：几何真值校验锁（1,912 项数值零幻觉）
+            机制 ④：几何数值溯源锁（2,152 项小数绑定工具记录）
         ================================================================= */}
         <div
           onClick={() => onSelectStep(3)}
@@ -257,9 +257,9 @@ export const ArchitecturePillarsMatrix: React.FC<ArchitecturePillarsMatrixProps>
           }`}
         >
           <div className="px-5 py-2.5 bg-gradient-to-r from-emerald-600 to-[#225CAF] text-white flex items-center justify-between shrink-0">
-            <span className="text-[21px] font-black">机制 ④：几何真值校验锁</span>
+            <span className="text-[21px] font-black">机制 ④：几何数值溯源锁</span>
             <span className="text-[16px] font-extrabold bg-white/20 px-3 py-0.5 rounded-xl">
-              全套基准 1,912 项数值零幻觉
+              16 组实盘共 2,152 项小数溯源
             </span>
           </div>
 

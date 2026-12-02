@@ -135,7 +135,7 @@ const RoomSweepAvoidanceScene: React.FC = () => {
       )}
 
       <mesh position={[hingeX, 0.03, hingeZ]} rotation={[-Math.PI / 2, 0, 0]}>
-        <circleGeometry args={[1.12, 28, 0, THREE.MathUtils.degToRad(28.5)]} />
+        <circleGeometry args={[1.12, 28, 0, THREE.MathUtils.degToRad(20.9)]} />
         <meshBasicMaterial color="#10B981" transparent opacity={0.36} side={THREE.DoubleSide} />
       </mesh>
 
@@ -144,8 +144,8 @@ const RoomSweepAvoidanceScene: React.FC = () => {
           args={[
             1.12,
             36,
-            THREE.MathUtils.degToRad(28.5),
-            THREE.MathUtils.degToRad(47.0),
+            THREE.MathUtils.degToRad(20.9),
+            THREE.MathUtils.degToRad(56.2),
           ]}
         />
         <meshBasicMaterial color="#E11D48" transparent opacity={0.44} side={THREE.DoubleSide} />
@@ -363,7 +363,7 @@ export const RoomSemanticAndCascadeStage: React.FC<RoomSemanticAndCascadeStagePr
           <div className="bg-slate-900/90 backdrop-blur-md text-white rounded-2xl px-4 py-2 text-[16px] font-extrabold text-center">
             {activeStep === 0
               ? '蓝=窗户 · 紫=房门组件 · 橙=实墙挂画 · 绿=独立座椅'
-              : '红扇区=28.5°起挡门禁区 · 绿椅=自动求出的室内安全位'}
+              : '红扇区=20.9°–77.1°挡门干涉区 · 绿椅=求出的室内安全位'}
           </div>
         </div>
       )}
